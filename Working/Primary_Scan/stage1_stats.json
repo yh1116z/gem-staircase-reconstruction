@@ -1,0 +1,149 @@
+{
+  "original": {
+    "verts": 521423,
+    "tris": 779451,
+    "materials": 28
+  },
+  "after_weld": {
+    "verts": 404490,
+    "tris": 779281
+  },
+  "degenerate_removed": 0,
+  "loose_verts_removed": 0,
+  "duplicate_faces_removed": 0,
+  "inconsistent_winding_edges": 0,
+  "nonmanifold_edges_kept": 426,
+  "repaired_fullres": {
+    "verts": 404490,
+    "tris": 779281
+  },
+  "optimized": {
+    "tris": 194820,
+    "verts": 106820
+  },
+  "deviation_m": {
+    "samples": 101123,
+    "median": 0.0017737637972459197,
+    "p95": 0.00660674325190484,
+    "p99": 0.016977178789675203,
+    "max": 0.2530252933502197,
+    "share_over_2cm": 0.00879127399305796,
+    "share_over_5cm": 0.0032336857094825114,
+    "share_over_10cm": 0.000909783135389575
+  },
+  "chunks": [
+    {
+      "name": "gem_primary_chunk_00",
+      "tris": 11321,
+      "area_m2": 191.13,
+      "uv_coverage": 0.4,
+      "texel_mm_at_2048": 10.7
+    },
+    {
+      "name": "gem_primary_chunk_01",
+      "tris": 9032,
+      "area_m2": 191.28,
+      "uv_coverage": 0.563,
+      "texel_mm_at_2048": 9.0
+    },
+    {
+      "name": "gem_primary_chunk_02",
+      "tris": 6001,
+      "area_m2": 191.18,
+      "uv_coverage": 0.657,
+      "texel_mm_at_2048": 8.3
+    },
+    {
+      "name": "gem_primary_chunk_03",
+      "tris": 10435,
+      "area_m2": 191.23,
+      "uv_coverage": 0.572,
+      "texel_mm_at_2048": 8.9
+    },
+    {
+      "name": "gem_primary_chunk_04",
+      "tris": 15860,
+      "area_m2": 191.18,
+      "uv_coverage": 0.602,
+      "texel_mm_at_2048": 8.7
+    },
+    {
+      "name": "gem_primary_chunk_05",
+      "tris": 17129,
+      "area_m2": 191.21,
+      "uv_coverage": 0.499,
+      "texel_mm_at_2048": 9.6
+    },
+    {
+      "name": "gem_primary_chunk_06",
+      "tris": 11782,
+      "area_m2": 191.23,
+      "uv_coverage": 0.677,
+      "texel_mm_at_2048": 8.2
+    },
+    {
+      "name": "gem_primary_chunk_07",
+      "tris": 17711,
+      "area_m2": 191.25,
+      "uv_coverage": 0.586,
+      "texel_mm_at_2048": 8.8
+    },
+    {
+      "name": "gem_primary_chunk_08",
+      "tris": 15398,
+      "area_m2": 191.17,
+      "uv_coverage": 0.519,
+      "texel_mm_at_2048": 9.4
+    },
+    {
+      "name": "gem_primary_chunk_09",
+      "tris": 8740,
+      "area_m2": 191.2,
+      "uv_coverage": 0.552,
+      "texel_mm_at_2048": 9.1
+    },
+    {
+      "name": "gem_primary_chunk_10",
+      "tris": 6297,
+      "area_m2": 191.15,
+      "uv_coverage": 0.525,
+      "texel_mm_at_2048": 9.3
+    },
+    {
+      "name": "gem_primary_chunk_11",
+      "tris": 6154,
+      "area_m2": 191.23,
+      "uv_coverage": 0.239,
+      "texel_mm_at_2048": 13.8
+    },
+    {
+      "name": "gem_primary_chunk_12",
+      "tris": 17907,
+      "area_m2": 191.2,
+      "uv_coverage": 0.573,
+      "texel_mm_at_2048": 8.9
+    },
+    {
+      "name": "gem_primary_chunk_13",
+      "tris": 20143,
+      "area_m2": 191.24,
+      "uv_coverage": 0.543,
+      "texel_mm_at_2048": 9.2
+    },
+    {
+      "name": "gem_primary_chunk_14",
+      "tris": 11943,
+      "area_m2": 191.24,
+      "uv_coverage": 0.518,
+      "texel_mm_at_2048": 9.4
+    },
+    {
+      "name": "gem_primary_chunk_15",
+      "tris": 8967,
+      "area_m2": 191.27,
+      "uv_coverage": 0.412,
+      "texel_mm_at_2048": 10.5
+    }
+  ],
+  "seconds": 114.7
+}

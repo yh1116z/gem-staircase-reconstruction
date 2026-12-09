@@ -1,0 +1,2096 @@
+{
+ "coordinate_system": "gem-great-hall-demo-v1",
+ "route_main_staircase": {
+  "description": "Ground level at the foot of the statue flight -> shared landing -> Erfan's upper flight -> upper landing. Auto-generated along the scanned floor; obstacle clearance 0.75 m.",
+  "nodes": [
+   {
+    "id": "r000",
+    "position": [
+     19.479,
+     0.773,
+     -42.071
+    ]
+   },
+   {
+    "id": "r001",
+    "position": [
+     18.331,
+     0.804,
+     -41.105
+    ]
+   },
+   {
+    "id": "r002",
+    "position": [
+     17.184,
+     0.869,
+     -40.138
+    ]
+   },
+   {
+    "id": "r003",
+    "position": [
+     16.077,
+     0.897,
+     -39.124
+    ]
+   },
+   {
+    "id": "r004",
+    "position": [
+     15.01,
+     0.903,
+     -38.063
+    ]
+   },
+   {
+    "id": "r005",
+    "position": [
+     13.903,
+     0.93,
+     -37.049
+    ]
+   },
+   {
+    "id": "r006",
+    "position": [
+     12.755,
+     0.953,
+     -36.082
+    ]
+   },
+   {
+    "id": "r007",
+    "position": [
+     11.608,
+     0.943,
+     -35.116
+    ]
+   },
+   {
+    "id": "r008",
+    "position": [
+     10.3,
+     0.911,
+     -34.341
+    ]
+   },
+   {
+    "id": "r009",
+    "position": [
+     8.83,
+     0.892,
+     -33.758
+    ]
+   },
+   {
+    "id": "r010",
+    "position": [
+     7.764,
+     0.92,
+     -32.696
+    ]
+   },
+   {
+    "id": "r011",
+    "position": [
+     7.099,
+     0.967,
+     -31.156
+    ]
+   },
+   {
+    "id": "r012",
+    "position": [
+     6.193,
+     0.998,
+     -29.903
+    ]
+   },
+   {
+    "id": "r013",
+    "position": [
+     5.046,
+     1.009,
+     -28.937
+    ]
+   },
+   {
+    "id": "r014",
+    "position": [
+     3.939,
+     1.008,
+     -27.922
+    ]
+   },
+   {
+    "id": "r015",
+    "position": [
+     2.872,
+     1.016,
+     -26.861
+    ]
+   },
+   {
+    "id": "r016",
+    "position": [
+     1.604,
+     1.159,
+     -26.038
+    ]
+   },
+   {
+    "id": "r017",
+    "position": [
+     0.134,
+     1.505,
+     -25.455
+    ]
+   },
+   {
+    "id": "r018",
+    "position": [
+     -1.174,
+     1.878,
+     -24.679
+    ]
+   },
+   {
+    "id": "r019",
+    "position": [
+     -2.321,
+     2.177,
+     -23.713
+    ]
+   },
+   {
+    "id": "r020",
+    "position": [
+     -3.469,
+     2.399,
+     -22.747
+    ]
+   },
+   {
+    "id": "r021",
+    "position": [
+     -4.616,
+     2.609,
+     -21.781
+    ]
+   },
+   {
+    "id": "r022",
+    "position": [
+     -5.844,
+     2.917,
+     -20.91
+    ]
+   },
+   {
+    "id": "r023",
+    "position": [
+     -7.152,
+     3.252,
+     -20.136
+    ]
+   },
+   {
+    "id": "r024",
+    "position": [
+     -8.38,
+     3.488,
+     -19.265
+    ]
+   },
+   {
+    "id": "r025",
+    "position": [
+     -9.528,
+     3.644,
+     -18.299
+    ]
+   },
+   {
+    "id": "r026",
+    "position": [
+     -10.957,
+     3.896,
+     -17.667
+    ]
+   },
+   {
+    "id": "r027",
+    "position": [
+     -12.668,
+     4.25,
+     -17.37
+    ]
+   },
+   {
+    "id": "r028",
+    "position": [
+     -14.218,
+     4.575,
+     -16.882
+    ]
+   },
+   {
+    "id": "r029",
+    "position": [
+     -15.607,
+     4.849,
+     -16.203
+    ]
+   },
+   {
+    "id": "r030",
+    "position": [
+     -16.956,
+     5.117,
+     -15.476
+    ]
+   },
+   {
+    "id": "r031",
+    "position": [
+     -18.264,
+     5.417,
+     -14.7
+    ]
+   },
+   {
+    "id": "r032",
+    "position": [
+     -19.492,
+     5.688,
+     -13.83
+    ]
+   },
+   {
+    "id": "r033",
+    "position": [
+     -20.639,
+     5.88,
+     -12.864
+    ]
+   },
+   {
+    "id": "r034",
+    "position": [
+     -21.787,
+     6.039,
+     -11.898
+    ]
+   },
+   {
+    "id": "r035",
+    "position": [
+     -22.974,
+     6.269,
+     -10.979
+    ]
+   },
+   {
+    "id": "r036",
+    "position": [
+     -24.202,
+     6.577,
+     -10.109
+    ]
+   },
+   {
+    "id": "r037",
+    "position": [
+     -25.43,
+     6.841,
+     -9.238
+    ]
+   },
+   {
+    "id": "r038",
+    "position": [
+     -26.658,
+     7.018,
+     -8.367
+    ]
+   },
+   {
+    "id": "r039",
+    "position": [
+     -27.645,
+     7.093,
+     -7.21
+    ]
+   },
+   {
+    "id": "r040",
+    "position": [
+     -28.389,
+     7.137,
+     -5.766
+    ]
+   },
+   {
+    "id": "r041",
+    "position": [
+     -29.255,
+     7.237,
+     -4.465
+    ]
+   },
+   {
+    "id": "r042",
+    "position": [
+     -29.919,
+     7.253,
+     -2.925
+    ]
+   },
+   {
+    "id": "r043",
+    "position": [
+     -30.181,
+     7.155,
+     -0.907
+    ]
+   },
+   {
+    "id": "r044",
+    "position": [
+     -30.523,
+     7.097,
+     1.015
+    ]
+   },
+   {
+    "id": "r045",
+    "position": [
+     -31.348,
+     7.136,
+     2.364
+    ]
+   },
+   {
+    "id": "r046",
+    "position": [
+     -32.657,
+     7.23,
+     3.139
+    ]
+   },
+   {
+    "id": "r047",
+    "position": [
+     -33.965,
+     7.286,
+     3.914
+    ]
+   },
+   {
+    "id": "r048",
+    "position": [
+     -35.193,
+     7.305,
+     4.784
+    ]
+   },
+   {
+    "id": "r049",
+    "position": [
+     -36.582,
+     7.33,
+     5.464
+    ]
+   },
+   {
+    "id": "r050",
+    "position": [
+     -38.293,
+     7.356,
+     5.761
+    ]
+   },
+   {
+    "id": "r051",
+    "position": [
+     -40.165,
+     7.435,
+     5.866
+    ]
+   },
+   {
+    "id": "r052",
+    "position": [
+     -41.634,
+     7.541,
+     6.45
+    ]
+   },
+   {
+    "id": "r053",
+    "position": [
+     -42.943,
+     7.721,
+     7.225
+    ]
+   },
+   {
+    "id": "r054",
+    "position": [
+     -43.969,
+     7.851,
+     8.334
+    ]
+   },
+   {
+    "id": "r055",
+    "position": [
+     -44.392,
+     7.731,
+     10.161
+    ]
+   },
+   {
+    "id": "r056",
+    "position": [
+     -45.097,
+     7.821,
+     11.653
+    ]
+   },
+   {
+    "id": "r057",
+    "position": [
+     -46.204,
+     8.3,
+     12.667
+    ]
+   },
+   {
+    "id": "r058",
+    "position": [
+     -47.27,
+     8.703,
+     13.729
+    ]
+   },
+   {
+    "id": "r059",
+    "position": [
+     -48.378,
+     8.827,
+     14.743
+    ]
+   },
+   {
+    "id": "r060",
+    "position": [
+     -49.525,
+     8.826,
+     15.709
+    ]
+   },
+   {
+    "id": "r061",
+    "position": [
+     -50.713,
+     8.927,
+     16.627
+    ]
+   },
+   {
+    "id": "r062",
+    "position": [
+     -52.061,
+     9.34,
+     17.355
+    ]
+   },
+   {
+    "id": "r063",
+    "position": [
+     -53.974,
+     9.95,
+     17.412
+    ]
+   },
+   {
+    "id": "r064",
+    "position": [
+     -56.248,
+     10.421,
+     17.04
+    ]
+   },
+   {
+    "id": "r065",
+    "position": [
+     -57.959,
+     10.762,
+     17.337
+    ]
+   },
+   {
+    "id": "r066",
+    "position": [
+     -59.147,
+     11.184,
+     18.255
+    ]
+   },
+   {
+    "id": "r067",
+    "position": [
+     -60.294,
+     11.663,
+     19.222
+    ]
+   },
+   {
+    "id": "r068",
+    "position": [
+     -61.2,
+     11.914,
+     20.475
+    ]
+   },
+   {
+    "id": "r069",
+    "position": [
+     -61.864,
+     11.927,
+     22.014
+    ]
+   },
+   {
+    "id": "r070",
+    "position": [
+     -62.65,
+     11.988,
+     23.41
+    ]
+   },
+   {
+    "id": "r071",
+    "position": [
+     -63.556,
+     12.229,
+     24.664
+    ]
+   },
+   {
+    "id": "r072",
+    "position": [
+     -64.501,
+     12.517,
+     25.869
+    ]
+   },
+   {
+    "id": "r073",
+    "position": [
+     -65.488,
+     12.58,
+     27.026
+    ]
+   },
+   {
+    "id": "r074",
+    "position": [
+     -66.635,
+     12.649,
+     27.992
+    ]
+   },
+   {
+    "id": "r075",
+    "position": [
+     -67.662,
+     12.804,
+     29.102
+    ]
+   },
+   {
+    "id": "r076",
+    "position": [
+     -68.326,
+     12.855,
+     30.642
+    ]
+   },
+   {
+    "id": "r077",
+    "position": [
+     -69.232,
+     13.059,
+     31.895
+    ]
+   },
+   {
+    "id": "r078",
+    "position": [
+     -70.541,
+     13.328,
+     32.67
+    ]
+   },
+   {
+    "id": "r079",
+    "position": [
+     -71.889,
+     13.423,
+     33.398
+    ]
+   },
+   {
+    "id": "r080",
+    "position": [
+     -73.439,
+     13.408,
+     33.886
+    ]
+   },
+   {
+    "id": "r081",
+    "position": [
+     -75.271,
+     13.374,
+     34.039
+    ]
+   },
+   {
+    "id": "r082",
+    "position": [
+     -76.821,
+     13.396,
+     34.527
+    ]
+   },
+   {
+    "id": "r083",
+    "position": [
+     -78.008,
+     13.478,
+     35.445
+    ]
+   }
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    18,
+    19
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    20,
+    21
+   ],
+   [
+    21,
+    22
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    28,
+    29
+   ],
+   [
+    29,
+    30
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    36,
+    37
+   ],
+   [
+    37,
+    38
+   ],
+   [
+    38,
+    39
+   ],
+   [
+    39,
+    40
+   ],
+   [
+    40,
+    41
+   ],
+   [
+    41,
+    42
+   ],
+   [
+    42,
+    43
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    44,
+    45
+   ],
+   [
+    45,
+    46
+   ],
+   [
+    46,
+    47
+   ],
+   [
+    47,
+    48
+   ],
+   [
+    48,
+    49
+   ],
+   [
+    49,
+    50
+   ],
+   [
+    50,
+    51
+   ],
+   [
+    51,
+    52
+   ],
+   [
+    52,
+    53
+   ],
+   [
+    53,
+    54
+   ],
+   [
+    54,
+    55
+   ],
+   [
+    55,
+    56
+   ],
+   [
+    56,
+    57
+   ],
+   [
+    57,
+    58
+   ],
+   [
+    58,
+    59
+   ],
+   [
+    59,
+    60
+   ],
+   [
+    60,
+    61
+   ],
+   [
+    61,
+    62
+   ],
+   [
+    62,
+    63
+   ],
+   [
+    63,
+    64
+   ],
+   [
+    64,
+    65
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    66,
+    67
+   ],
+   [
+    67,
+    68
+   ],
+   [
+    68,
+    69
+   ],
+   [
+    69,
+    70
+   ],
+   [
+    70,
+    71
+   ],
+   [
+    71,
+    72
+   ],
+   [
+    72,
+    73
+   ],
+   [
+    73,
+    74
+   ],
+   [
+    74,
+    75
+   ],
+   [
+    75,
+    76
+   ],
+   [
+    76,
+    77
+   ],
+   [
+    77,
+    78
+   ],
+   [
+    78,
+    79
+   ],
+   [
+    79,
+    80
+   ],
+   [
+    80,
+    81
+   ],
+   [
+    81,
+    82
+   ],
+   [
+    82,
+    83
+   ]
+  ]
+ },
+ "exhibits": [
+  {
+   "id": "exhibit_01",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -84.946,
+    14.277,
+    31.045
+   ],
+   "top_height": 15.46,
+   "object_height_m": 1.18,
+   "footprint_m2": 0.5,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_02",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -84.237,
+    14.739,
+    29.735
+   ],
+   "top_height": 17.09,
+   "object_height_m": 2.35,
+   "footprint_m2": 0.88,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_03",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -81.801,
+    13.35,
+    27.92
+   ],
+   "top_height": 14.63,
+   "object_height_m": 1.28,
+   "footprint_m2": 0.69,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_04",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -76.875,
+    13.374,
+    35.171
+   ],
+   "top_height": 18.06,
+   "object_height_m": 4.69,
+   "footprint_m2": 5.06,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_05",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -76.74,
+    15.685,
+    27.659
+   ],
+   "top_height": 15.63,
+   "object_height_m": -0.05,
+   "footprint_m2": 0.88,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_06",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -75.574,
+    13.918,
+    24.998
+   ],
+   "top_height": 15.99,
+   "object_height_m": 2.07,
+   "footprint_m2": 4.12,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_07",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -74.97,
+    13.866,
+    14.355
+   ],
+   "top_height": 15.83,
+   "object_height_m": 1.96,
+   "footprint_m2": 1.38,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_08",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -74.836,
+    13.208,
+    21.718
+   ],
+   "top_height": 14.83,
+   "object_height_m": 1.63,
+   "footprint_m2": 0.75,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_09",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -74.553,
+    13.249,
+    12.489
+   ],
+   "top_height": 15.8,
+   "object_height_m": 2.55,
+   "footprint_m2": 1.81,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_10",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -72.718,
+    13.723,
+    28.827
+   ],
+   "top_height": 15.01,
+   "object_height_m": 1.29,
+   "footprint_m2": 0.5,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_11",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -70.746,
+    13.944,
+    28.214
+   ],
+   "top_height": 15.25,
+   "object_height_m": 1.31,
+   "footprint_m2": 5.25,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_12",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -70.51,
+    13.301,
+    15.401
+   ],
+   "top_height": 16.11,
+   "object_height_m": 2.81,
+   "footprint_m2": 1.44,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_13",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -70.114,
+    13.22,
+    18.219
+   ],
+   "top_height": 14.89,
+   "object_height_m": 1.67,
+   "footprint_m2": 2.0,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_14",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -69.143,
+    14.065,
+    21.13
+   ],
+   "top_height": 17.6,
+   "object_height_m": 3.53,
+   "footprint_m2": 3.19,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_15",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -68.941,
+    13.419,
+    33.424
+   ],
+   "top_height": 18.14,
+   "object_height_m": 4.73,
+   "footprint_m2": 2.75,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_16",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -65.115,
+    13.227,
+    14.627
+   ],
+   "top_height": 18.11,
+   "object_height_m": 4.89,
+   "footprint_m2": 2.56,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_17",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -62.555,
+    11.907,
+    21.33
+   ],
+   "top_height": 16.19,
+   "object_height_m": 4.28,
+   "footprint_m2": 2.5,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_18",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -56.779,
+    10.732,
+    23.35
+   ],
+   "top_height": 14.51,
+   "object_height_m": 3.77,
+   "footprint_m2": 5.44,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_19",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -56.117,
+    16.532,
+    18.98
+   ],
+   "top_height": 15.79,
+   "object_height_m": -0.75,
+   "footprint_m2": 2.44,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_20",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -51.893,
+    12.52,
+    10.724
+   ],
+   "top_height": 14.57,
+   "object_height_m": 2.05,
+   "footprint_m2": 2.75,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_21",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -50.136,
+    9.145,
+    20.077
+   ],
+   "top_height": 13.71,
+   "object_height_m": 4.56,
+   "footprint_m2": 5.31,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_22",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -49.586,
+    9.091,
+    27.234
+   ],
+   "top_height": 14.49,
+   "object_height_m": 5.4,
+   "footprint_m2": 2.5,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_23",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -49.098,
+    9.355,
+    12.289
+   ],
+   "top_height": 10.87,
+   "object_height_m": 1.51,
+   "footprint_m2": 2.25,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_24",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -44.511,
+    9.674,
+    2.062
+   ],
+   "top_height": 13.18,
+   "object_height_m": 3.5,
+   "footprint_m2": 0.5,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_25",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -44.3,
+    7.37,
+    25.307
+   ],
+   "top_height": 10.92,
+   "object_height_m": 3.55,
+   "footprint_m2": 3.38,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_26",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -44.185,
+    9.094,
+    0.516
+   ],
+   "top_height": 13.33,
+   "object_height_m": 4.24,
+   "footprint_m2": 0.62,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_27",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -42.296,
+    7.559,
+    14.841
+   ],
+   "top_height": 9.0,
+   "object_height_m": 1.44,
+   "footprint_m2": 0.81,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_28",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -40.481,
+    7.288,
+    14.896
+   ],
+   "top_height": 8.56,
+   "object_height_m": 1.27,
+   "footprint_m2": 1.19,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_29",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -38.641,
+    7.296,
+    20.422
+   ],
+   "top_height": 8.47,
+   "object_height_m": 1.17,
+   "footprint_m2": 0.5,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_30",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -37.999,
+    7.527,
+    32.049
+   ],
+   "top_height": 9.15,
+   "object_height_m": 1.62,
+   "footprint_m2": 0.5,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_31",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -37.647,
+    7.483,
+    -0.89
+   ],
+   "top_height": 10.91,
+   "object_height_m": 3.43,
+   "footprint_m2": 5.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_32",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -37.627,
+    7.607,
+    18.72
+   ],
+   "top_height": 12.57,
+   "object_height_m": 4.97,
+   "footprint_m2": 2.81,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_33",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -37.622,
+    8.929,
+    1.626
+   ],
+   "top_height": 8.86,
+   "object_height_m": -0.07,
+   "footprint_m2": 1.0,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_34",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -37.316,
+    7.535,
+    15.046
+   ],
+   "top_height": 12.51,
+   "object_height_m": 4.98,
+   "footprint_m2": 3.25,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_35",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -36.874,
+    7.515,
+    -3.688
+   ],
+   "top_height": 8.91,
+   "object_height_m": 1.4,
+   "footprint_m2": 0.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_36",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -36.416,
+    7.284,
+    2.357
+   ],
+   "top_height": 8.85,
+   "object_height_m": 1.57,
+   "footprint_m2": 1.06,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_37",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -33.608,
+    7.265,
+    -1.674
+   ],
+   "top_height": 8.76,
+   "object_height_m": 1.5,
+   "footprint_m2": 0.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_38",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -32.34,
+    7.063,
+    0.319
+   ],
+   "top_height": 11.93,
+   "object_height_m": 4.87,
+   "footprint_m2": 4.81,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_39",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -31.81,
+    7.487,
+    -3.222
+   ],
+   "top_height": 12.4,
+   "object_height_m": 4.91,
+   "footprint_m2": 2.94,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_40",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -29.766,
+    7.106,
+    20.192
+   ],
+   "top_height": 11.52,
+   "object_height_m": 4.42,
+   "footprint_m2": 2.69,
+   "source_scan": "erfan_upper",
+   "identified": false
+  },
+  {
+   "id": "exhibit_41",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -29.364,
+    7.944,
+    27.066
+   ],
+   "top_height": 9.73,
+   "object_height_m": 1.79,
+   "footprint_m2": 4.19,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_42",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -29.361,
+    6.99,
+    -6.356
+   ],
+   "top_height": 9.47,
+   "object_height_m": 2.48,
+   "footprint_m2": 3.25,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_43",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -28.681,
+    7.051,
+    -8.977
+   ],
+   "top_height": 8.28,
+   "object_height_m": 1.23,
+   "footprint_m2": 0.5,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_44",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -28.361,
+    6.698,
+    32.768
+   ],
+   "top_height": 7.81,
+   "object_height_m": 1.11,
+   "footprint_m2": 0.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_45",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -28.284,
+    6.781,
+    31.249
+   ],
+   "top_height": 7.91,
+   "object_height_m": 1.12,
+   "footprint_m2": 0.5,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_46",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -27.598,
+    6.572,
+    25.352
+   ],
+   "top_height": 8.63,
+   "object_height_m": 2.06,
+   "footprint_m2": 2.0,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_47",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -26.23,
+    6.977,
+    -3.255
+   ],
+   "top_height": 10.21,
+   "object_height_m": 3.23,
+   "footprint_m2": 1.62,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_48",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -24.996,
+    6.76,
+    -17.035
+   ],
+   "top_height": 11.61,
+   "object_height_m": 4.85,
+   "footprint_m2": 4.0,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_49",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -24.715,
+    5.417,
+    14.904
+   ],
+   "top_height": 6.57,
+   "object_height_m": 1.15,
+   "footprint_m2": 1.94,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_50",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -24.242,
+    8.819,
+    -7.454
+   ],
+   "top_height": 8.8,
+   "object_height_m": -0.02,
+   "footprint_m2": 1.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_51",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -20.743,
+    9.566,
+    -9.519
+   ],
+   "top_height": 9.49,
+   "object_height_m": -0.08,
+   "footprint_m2": 2.31,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_52",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -20.69,
+    10.001,
+    -5.898
+   ],
+   "top_height": 9.95,
+   "object_height_m": -0.06,
+   "footprint_m2": 2.12,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_53",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -20.515,
+    8.448,
+    -17.296
+   ],
+   "top_height": 8.41,
+   "object_height_m": -0.04,
+   "footprint_m2": 1.12,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_54",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -19.38,
+    5.557,
+    -9.602
+   ],
+   "top_height": 6.68,
+   "object_height_m": 1.12,
+   "footprint_m2": 2.19,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_55",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -17.468,
+    6.253,
+    -12.725
+   ],
+   "top_height": 8.11,
+   "object_height_m": 1.85,
+   "footprint_m2": 1.81,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_56",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -15.582,
+    5.621,
+    34.05
+   ],
+   "top_height": 7.18,
+   "object_height_m": 1.56,
+   "footprint_m2": 1.0,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_57",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -14.751,
+    5.782,
+    -13.459
+   ],
+   "top_height": 8.06,
+   "object_height_m": 2.27,
+   "footprint_m2": 2.88,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_58",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -14.608,
+    6.097,
+    35.176
+   ],
+   "top_height": 7.76,
+   "object_height_m": 1.66,
+   "footprint_m2": 2.44,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_59",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -13.003,
+    4.452,
+    -22.662
+   ],
+   "top_height": 9.43,
+   "object_height_m": 4.98,
+   "footprint_m2": 3.56,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_60",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -12.085,
+    4.215,
+    -17.053
+   ],
+   "top_height": 5.73,
+   "object_height_m": 1.51,
+   "footprint_m2": 1.38,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_61",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -11.834,
+    7.381,
+    -13.479
+   ],
+   "top_height": 7.3,
+   "object_height_m": -0.08,
+   "footprint_m2": 3.44,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_62",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -9.449,
+    5.46,
+    -22.523
+   ],
+   "top_height": 6.07,
+   "object_height_m": 0.61,
+   "footprint_m2": 1.19,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_63",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -8.511,
+    7.929,
+    -13.748
+   ],
+   "top_height": 7.52,
+   "object_height_m": -0.4,
+   "footprint_m2": 4.31,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_64",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -6.26,
+    6.008,
+    -15.77
+   ],
+   "top_height": 6.01,
+   "object_height_m": 0.0,
+   "footprint_m2": 2.44,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_65",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -3.209,
+    1.557,
+    -2.941
+   ],
+   "top_height": 5.03,
+   "object_height_m": 3.47,
+   "footprint_m2": 3.88,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_66",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -2.878,
+    5.075,
+    -17.231
+   ],
+   "top_height": 6.08,
+   "object_height_m": 1.0,
+   "footprint_m2": 4.0,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_67",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    -1.11,
+    2.911,
+    1.31
+   ],
+   "top_height": 3.07,
+   "object_height_m": 0.16,
+   "footprint_m2": 1.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_68",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    3.018,
+    -0.071,
+    -6.999
+   ],
+   "top_height": 1.52,
+   "object_height_m": 1.59,
+   "footprint_m2": 0.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_69",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    3.109,
+    0.386,
+    4.935
+   ],
+   "top_height": 1.74,
+   "object_height_m": 1.36,
+   "footprint_m2": 0.62,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_70",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    3.439,
+    0.025,
+    -3.768
+   ],
+   "top_height": 1.58,
+   "object_height_m": 1.55,
+   "footprint_m2": 1.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_71",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    14.134,
+    1.081,
+    -38.898
+   ],
+   "top_height": 4.03,
+   "object_height_m": 2.95,
+   "footprint_m2": 1.5,
+   "source_scan": "youssef_primary",
+   "identified": false
+  },
+  {
+   "id": "exhibit_72",
+   "name": null,
+   "kind": "tall object on floor (statue / stela / column candidate)",
+   "position": [
+    42.917,
+    0.439,
+    25.359
+   ],
+   "top_height": 5.1,
+   "object_height_m": 4.66,
+   "footprint_m2": 3.69,
+   "source_scan": "youssef_primary",
+   "identified": false
+  }
+ ]
+}

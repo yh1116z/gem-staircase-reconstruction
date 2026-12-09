@@ -1,0 +1,70 @@
+{
+  "bake_seconds": 72.1,
+  "images": [
+    {
+      "image": "gem_primary_chunk_00_albedo",
+      "share_pure_black_px": 0.474
+    },
+    {
+      "image": "gem_primary_chunk_01_albedo",
+      "share_pure_black_px": 0.2685
+    },
+    {
+      "image": "gem_primary_chunk_02_albedo",
+      "share_pure_black_px": 0.2754
+    },
+    {
+      "image": "gem_primary_chunk_03_albedo",
+      "share_pure_black_px": 0.2709
+    },
+    {
+      "image": "gem_primary_chunk_04_albedo",
+      "share_pure_black_px": 0.1779
+    },
+    {
+      "image": "gem_primary_chunk_05_albedo",
+      "share_pure_black_px": 0.2458
+    },
+    {
+      "image": "gem_primary_chunk_06_albedo",
+      "share_pure_black_px": 0.1616
+    },
+    {
+      "image": "gem_primary_chunk_07_albedo",
+      "share_pure_black_px": 0.1901
+    },
+    {
+      "image": "gem_primary_chunk_08_albedo",
+      "share_pure_black_px": 0.2939
+    },
+    {
+      "image": "gem_primary_chunk_09_albedo",
+      "share_pure_black_px": 0.3382
+    },
+    {
+      "image": "gem_primary_chunk_10_albedo",
+      "share_pure_black_px": 0.3895
+    },
+    {
+      "image": "gem_primary_chunk_11_albedo",
+      "share_pure_black_px": 0.699
+    },
+    {
+      "image": "gem_primary_chunk_12_albedo",
+      "share_pure_black_px": 0.2002
+    },
+    {
+      "image": "gem_primary_chunk_13_albedo",
+      "share_pure_black_px": 0.196
+    },
+    {
+      "image": "gem_primary_chunk_14_albedo",
+      "share_pure_black_px": 0.2852
+    },
+    {
+      "image": "gem_primary_chunk_15_albedo",
+      "share_pure_black_px": 0.4765
+    }
+  ],
+  "seconds": 77.1
+}

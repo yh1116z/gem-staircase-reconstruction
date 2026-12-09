@@ -1,0 +1,6 @@
+Info: Saved as "stage1_prepared.blend"
+STAGE1 DONE {"original": {"verts": 521423, "tris": 779451, "materials": 28}, "after_weld": {"verts": 404490, "tris": 779281}, "degenerate_removed": 0, "loose_verts_removed": 0, "duplicate_faces_removed": 0, "inconsistent_winding_edges": 0, "nonmanifold_edges_kept": 426, "repaired_fullres": {"verts": 404490, "tris": 779281}, "optimized": {"tris": 194820, "verts": 106820}, "deviation_m": {"samples": 101123, "median": 0.0017737637972459197, "p95": 0.00660674325190484, "p99": 0.016977178789675203, "max": 0.2530252933502197, "share_over_2cm": 0.00879127399305796, "share_over_5cm": 0.0032336857094825114, "share_over_10cm": 0.000909783135389575}, "seconds": 114.7}
+Blender 4.5.15 LTS (hash 5afeabba6097 built 2026-10-22 01:31:45)
+OBJ import of '09_12_2026.obj' took 676.49 ms
+
+Blender quit

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEM Scan Viewer</title>
+<style>
+  :root { --bg:#1d1f22; --fg:#e8e6e1; --muted:#9a978f; --accent:#e0b04a; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:13px/1.4 -apple-system,system-ui,sans-serif; }
+  #c { position:fixed; inset:0; }
+  #hud { position:fixed; left:12px; top:12px; background:rgba(0,0,0,.6); padding:10px 12px; border-radius:8px; max-width:360px; white-space:pre; font-family:ui-monospace,Menlo,monospace; font-size:12px; }
+  #hud b { color:var(--accent); }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">loading…</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+const q = new URLSearchParams(location.search);
+const model = q.get('model') || '../gem_hallway_optimized.glb';
+const hud = document.getElementById('hud');
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x1d1f22);
+const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.05, 500);
+const controls = new OrbitControls(camera, renderer.domElement);
+scene.add(new THREE.AxesHelper(2));   // origin of gem-great-hall-demo-v1 (red X, green Y up, blue Z)
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+
+const stats = { model, status: 'loading' };
+window.__stats = stats;
+const t0 = performance.now();
+const loader = new GLTFLoader();
+const draco = new DRACOLoader(); draco.setDecoderPath('https://unpkg.com/three@0.160.0/examples/jsm/libs/draco/gltf/');
+loader.setDRACOLoader(draco);
+
+// Test markers (gem-great-hall-demo-v1 coordinates, metres). Filled from the coordinates JSON if present.
+const markerGroup = new THREE.Group(); scene.add(markerGroup);
+function addMarker(p, color, label) {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(0.25, 16, 12), new THREE.MeshBasicMaterial({ color }));
+  m.position.set(p[0], p[1], p[2]); m.userData.label = label; markerGroup.add(m);
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 2), new THREE.MeshBasicMaterial({ color }));
+  pole.position.set(p[0], p[1] + 1, p[2]); markerGroup.add(pole);
+}
+try {
+  const meta = await (await fetch('../gem_hallway_coordinates.json')).json();
+  for (const l of (meta.landmarks || [])) if (l.position) addMarker(l.position, 0xff3355, l.id);
+  stats.markers = markerGroup.children.length / 2;
+} catch (e) { stats.markers = 0; }
+
+loader.load(model, (gltf) => {
+  const root = gltf.scene; scene.add(root);
+  stats.loadMs = Math.round(performance.now() - t0);
+  const box = new THREE.Box3().setFromObject(root);
+  stats.bboxMin = box.min.toArray().map(v => +v.toFixed(3));
+  stats.bboxMax = box.max.toArray().map(v => +v.toFixed(3));
+  let tris = 0, meshes = 0, unlit = 0, textures = new Set(), missingTex = 0;
+  root.traverse(o => { if (o.isMesh) { meshes++; tris += (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3;
+    if (o.material.isMeshBasicMaterial) unlit++; if (o.material.map) textures.add(o.material.map); else missingTex++; } });
+  Object.assign(stats, { meshes, tris, unlitMaterials: unlit, textures: textures.size, meshesWithoutTexture: missingTex,
+    extras: root.children[0]?.userData || {} });
+  const c = box.getCenter(new THREE.Vector3()); const s = box.getSize(new THREE.Vector3());
+  controls.target.copy(c); camera.position.set(c.x + s.x * 0.35, c.y + s.y * 2.5 + 10, c.z + s.z * 0.45); controls.update();
+  stats.status = 'loaded';
+  measure();
+}, (ev) => { stats.bytesLoaded = ev.loaded; }, (err) => { stats.status = 'error: ' + err.message; hud.textContent = stats.status; });
+
+let frames = 0, tStart = 0;
+function measure() { frames = 0; tStart = performance.now(); stats.fps = null; }
+function loop() {
+  requestAnimationFrame(loop);
+  controls.update(); renderer.render(scene, camera); frames++;
+  const now = performance.now();
+  if (stats.status === 'loaded' && now - tStart > 3000) {
+    stats.fps = Math.round(frames * 1000 / (now - tStart)); frames = 0; tStart = now;
+    stats.drawCalls = renderer.info.render.calls; stats.gpuTextures = renderer.info.memory.textures; stats.gpuGeometries = renderer.info.memory.geometries;
+    if (performance.memory) stats.jsHeapMB = Math.round(performance.memory.usedJSHeapSize / 1048576);
+    hud.innerHTML = `<b>${model.split('/').pop()}</b>\nload ${stats.loadMs} ms   fps ${stats.fps}\n` +
+      `meshes ${stats.meshes}   tris ${stats.tris}\ndraw calls ${stats.drawCalls}   textures ${stats.textures} (unlit ${stats.unlitMaterials})\n` +
+      `bbox min ${stats.bboxMin}\nbbox max ${stats.bboxMax}\nmarkers ${stats.markers}` + (stats.jsHeapMB ? `\nJS heap ${stats.jsHeapMB} MB` : '');
+  }
+}
+loop();
+window.__setView = (pos, target) => { camera.position.set(...pos); controls.target.set(...target); controls.update(); };
+</script>
+</body>
+</html>

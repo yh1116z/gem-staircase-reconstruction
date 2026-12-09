@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-10",
+ "asset": "Exports/gem_environment_draco.glb",
+ "tris": 323371,
+ "materials": 27,
+ "textures": 24,
+ "usdchecker_arkit": "Success",
+ "browser": {
+  "load_ms_local": [
+   357,
+   659
+  ],
+  "fps": 60,
+  "js_heap_mb": 67,
+  "draw_calls_typical": "146-216 (incl. markers/route)"
+ },
+ "pwa": {
+  "service_worker": "activated (Chrome)",
+  "cached": [
+   "app shell",
+   "three.js modules",
+   "draco decoder",
+   "gem_environment_draco.glb",
+   "gem_environment_coordinates.json"
+  ],
+  "offline_reload": "PASS (Chrome headless, network offline)",
+  "claude_browser_pane": "service worker registration unsupported in pane"
+ },
+ "features_tested": [
+  "layer toggles",
+  "estimated highlight",
+  "route to top (132 m)",
+  "route to exhibit",
+  "first-person walk-through",
+  "exhibit selection/info panel"
+ ],
+ "screenshots": "Documentation/screenshots/combined/"
+}

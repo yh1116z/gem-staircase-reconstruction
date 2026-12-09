@@ -1,0 +1,38 @@
+{
+  "bake_seconds": 24.2,
+  "images": [
+    {
+      "image": "gem_erfan_chunk_00_albedo",
+      "share_pure_black_px": 0.186
+    },
+    {
+      "image": "gem_erfan_chunk_01_albedo",
+      "share_pure_black_px": 0.2793
+    },
+    {
+      "image": "gem_erfan_chunk_02_albedo",
+      "share_pure_black_px": 0.2485
+    },
+    {
+      "image": "gem_erfan_chunk_03_albedo",
+      "share_pure_black_px": 0.222
+    },
+    {
+      "image": "gem_erfan_chunk_04_albedo",
+      "share_pure_black_px": 0.2609
+    },
+    {
+      "image": "gem_erfan_chunk_05_albedo",
+      "share_pure_black_px": 0.2084
+    },
+    {
+      "image": "gem_erfan_chunk_06_albedo",
+      "share_pure_black_px": 0.2127
+    },
+    {
+      "image": "gem_erfan_chunk_07_albedo",
+      "share_pure_black_px": 0.2799
+    }
+  ],
+  "seconds": 27.7
+}

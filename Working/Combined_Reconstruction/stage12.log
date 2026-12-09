@@ -1,0 +1,203 @@
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+00:30:36 | INFO: Starting glTF 2.0 export
+00:30:36 | INFO: Extracting primitive: infill_estimated_ceiling
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: infill_estimated_floor
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: infill_estimated_walls
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_00
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_01
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_02
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_03
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_04
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_05
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_06
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_07
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_00
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_01
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_02
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_03
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_04
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_05
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_06
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_07
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_08
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_09
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_10
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_11
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_12
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_13
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_14
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_15
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Finished glTF 2.0 export in 0.6652820110321045 s
+
+00:30:36 | INFO: Starting glTF 2.0 export
+00:30:36 | INFO: Extracting primitive: infill_estimated_ceiling
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: infill_estimated_floor
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: infill_estimated_walls
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_00
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_01
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_02
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_03
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_04
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_05
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_06
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_erfan_chunk_07
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_00
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_01
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_02
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_03
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_04
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_05
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_06
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_07
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_08
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_09
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_10
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_11
+00:30:36 | INFO: Primitives created: 1
+00:30:36 | INFO: Extracting primitive: gem_primary_chunk_12
+00:30:37 | INFO: Primitives created: 1
+00:30:37 | INFO: Extracting primitive: gem_primary_chunk_13
+00:30:37 | INFO: Primitives created: 1
+00:30:37 | INFO: Extracting primitive: gem_primary_chunk_14
+00:30:37 | INFO: Primitives created: 1
+00:30:37 | INFO: Extracting primitive: gem_primary_chunk_15
+00:30:37 | INFO: Primitives created: 1
+00:30:37 | INFO: Draco encoder: Encoding mesh infill_estimated_ceiling.
+00:30:37 | INFO: Draco encoder: Encoding mesh infill_estimated_floor.
+00:30:37 | INFO: Draco encoder: Encoding mesh infill_estimated_walls.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_00.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_01.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_02.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_03.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_04.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_05.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_06.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_erfan_chunk_07.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_00.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_01.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_02.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_03.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_04.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_05.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_06.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_07.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_08.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_09.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_10.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_11.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_12.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_13.
+Blender 4.5.15 LTS (hash 5afeabba6097 built 2026-10-22 01:31:45)
+Read blend: "/Users/youssefashraf/Documents/3D/GEM_Reconstruction/Working/Primary_Scan/stage2_baked.blend"
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17591 vertices, 17619 indices, raw size: 457422, encoded size: 96598, compression ratio: 4.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 42261 vertices, 42291 indices, raw size: 1098630, encoded size: 221367, compression ratio: 4.96
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 442 vertices, 582 indices, raw size: 11772, encoded size: 2841, compression ratio: 4.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8246 vertices, 26964 indices, raw size: 316392, encoded size: 72148, compression ratio: 4.39
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9712 vertices, 30672 indices, raw size: 370208, encoded size: 86987, compression ratio: 4.26
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 18353 vertices, 55164 indices, raw size: 692856, encoded size: 158476, compression ratio: 4.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 13822 vertices, 42213 indices, raw size: 522858, encoded size: 120762, compression ratio: 4.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 18286 vertices, 56301 indices, raw size: 692570, encoded size: 159146, compression ratio: 4.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10294 vertices, 32697 indices, raw size: 392306, encoded size: 90001, compression ratio: 4.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15400 vertices, 49722 indices, raw size: 588212, encoded size: 133031, compression ratio: 4.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10424 vertices, 31428 indices, raw size: 393512, encoded size: 92222, compression ratio: 4.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10893 vertices, 33963 indices, raw size: 413654, encoded size: 93724, compression ratio: 4.41
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9411 vertices, 27096 indices, raw size: 353392, encoded size: 84089, compression ratio: 4.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5715 vertices, 18003 indices, raw size: 217542, encoded size: 52385, compression ratio: 4.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9961 vertices, 31305 indices, raw size: 379026, encoded size: 90873, compression ratio: 4.17
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15715 vertices, 47580 indices, raw size: 593560, encoded size: 135829, compression ratio: 4.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17556 vertices, 51387 indices, raw size: 660534, encoded size: 152457, compression ratio: 4.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10104 vertices, 35346 indices, raw size: 391300, encoded size: 89950, compression ratio: 4.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16232 vertices, 53133 indices, raw size: 621626, encoded size: 140355, compression ratio: 4.43
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14498 vertices, 46194 indices, raw size: 551236, encoded size: 121801, compression ratio: 4.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7936 vertices, 26220 indices, raw size: 304536, encoded size: 70506, compression ratio: 4.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6235 vertices, 18891 indices, raw size: 235670, encoded size: 56248, compression ratio: 4.19
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5601 vertices, 18462 indices, raw size: 215132, encoded size: 48632, compression ratio: 4.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16992 vertices, 53721 indices, raw size: 645010, encoded size: 148037, compression ratio: 4.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19369 vertices, 6042900:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_14.
+00:30:37 | INFO: Draco encoder: Encoding mesh gem_primary_chunk_15.
+00:30:37 | INFO: Finished glTF 2.0 export in 0.49860501289367676 s
+
+Info: Saved as "gem_environment.blend"
+STAGE12 DONE {"tris": {"scan_primary": 194820, "scan_erfan": 108387, "infill_floor": 14097, "infill_walls": 194, "infill_ceiling": 5873}, "bbox_scan": [[-89.87799835205078, -0.3840000033378601, -42.34700012207031], [44.65599822998047, 20.871000289916992, 42.345001220703125]], "bbox_all": [[-89.87799835205078, -0.5059999823570251, -42.643001556396484], [45.05099868774414, 23.974000930786133, 42.606998443603516]], "materials_scan": 24}
+ indices, raw size: 734490, encoded size: 168797, compression ratio: 4.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12192 vertices, 35829 indices, raw size: 459274, encoded size: 102694, compression ratio: 4.47
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8849 vertices, 26901 indices, raw size: 334954, encoded size: 77769, compression ratio: 4.31
+USD export of '/Users/youssefashraf/Documents/3D/GEM_Reconstruction/Exports/gem_environment.usdz' took 284.55 ms
+
+Blender quit

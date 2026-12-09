@@ -1,0 +1,14 @@
+{
+  "grid_res_m": 0.25,
+  "close_radius_m": 2.5,
+  "wall_height_above_floor_m": 9.0,
+  "walkable_area_m2": 3765.0,
+  "scanned_floor_area_m2": 2962.375,
+  "filled_floor_area_m2": 802.625,
+  "regions_kept": 1,
+  "regions_dropped": 1,
+  "floor_tris": 117490,
+  "wall_tris": 194,
+  "ceiling_tris": 117490,
+  "wall_length_m": 407.7
+}

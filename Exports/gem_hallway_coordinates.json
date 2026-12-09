@@ -1,0 +1,91 @@
+{
+  "environment_id": "gem-primary-staircase-scan-v1",
+  "coordinate_system": "gem-great-hall-demo-v1",
+  "status": "primary scan only; Erfan upper-staircase scan NOT yet aligned (see alignment_report.md)",
+  "units": "meters",
+  "axes": {
+    "x": "horizontal (Polycam X axis, kept unchanged)",
+    "y": "up (gravity-aligned, from the iPhone IMU via Polycam)",
+    "z": "horizontal depth (Polycam Z axis, kept unchanged)",
+    "handedness": "right-handed, glTF / RealityKit convention",
+    "note": "The scan was not rotated. Horizontal axes are Polycam's arbitrary capture heading, not aligned to the building grid. X/Z are therefore not 'width/depth' of a single hallway: the scan contains two stair bands at different headings."
+  },
+  "origin": {
+    "definition": "Y = 0 is the finished ground-floor level at the foot of the Grand Staircase (area-weighted median of upward-facing ground-floor faces, p5-p95 spread 0.38 m). X = 0, Z = 0 is the horizontal centre of the Polycam export, which is NOT a physical landmark.",
+    "physical_reference": "ground floor level only",
+    "recommendation": "Once a surveyed landmark is chosen on site (e.g. a corner of a named statue plinth), add a horizontal offset here; do not edit the GLB."
+  },
+  "transform_from_source": {
+    "source": "Original/Youssef_Primary_Scan/obj/09_12_2026.obj (Polycam OBJ, Y-up, meters)",
+    "rotation_deg": [0.0, 0.0, 0.0],
+    "scale": 1.0,
+    "translation": [0.0, 8.2039, 0.0],
+    "matrix_row_major": [[1,0,0,0],[0,1,0,8.2039],[0,0,1,0],[0,0,0,1]],
+    "note": "p_gem = p_polycam_obj + (0, 8.2039, 0). Baked into vertex positions; the GLB root node has an identity transform."
+  },
+  "scale_trust": {
+    "basis": "iPhone LiDAR + visual-inertial tracking (Polycam), metric",
+    "independently_verified": false,
+    "expected_error": "about 1-2 % over tens of meters; drift grows with path length",
+    "calibration_procedure": "Measure 2-3 distances on site (one riser height, one plinth width, distance between two plinth corners). Compare with the same distances in the GLB. If the mean error exceeds 1 %, apply one uniform scale about the origin and record it here."
+  },
+  "bounding_box": {
+    "min": [-44.657, -0.384, -42.347],
+    "max": [44.656, 16.551, 42.345],
+    "size": [89.313, 16.935, 84.692],
+    "note": "Includes small fragments: a few faces lie up to 0.38 m below the reference floor (uneven floor / scan noise), and wall fragments reach 16.5 m."
+  },
+  "levels": [
+    { "id": "ground_floor", "y": 0.0, "confidence": "high" },
+    { "id": "top_landing_west", "y": 7.175, "y_range": [6.91, 7.45], "confidence": "high" }
+  ],
+  "landmarks": [
+    { "id": "ground_floor_reference", "position": [18.985, 0.012, 4.312], "kind": "area centroid of captured ground floor", "accuracy_m": 2.0 },
+    { "id": "upper_stair_band_low_end", "position": [4.76, 1.864, -30.75], "kind": "approximate end of the statue-lined stair band (PCA of tread surfaces)", "accuracy_m": 2.0 },
+    { "id": "upper_stair_band_high_end", "position": [-25.74, 6.574, -1.16], "kind": "approximate", "accuracy_m": 2.0 },
+    { "id": "lower_stair_band_low_end", "position": [-1.0, 2.174, -15.65], "kind": "approximate", "accuracy_m": 2.0 },
+    { "id": "lower_stair_band_high_end", "position": [-22.98, 6.044, 39.12], "kind": "approximate", "accuracy_m": 2.0 },
+    { "id": "top_landing_west_edge", "position": [-40.298, 7.352, 3.305], "kind": "western edge of captured top landing (candidate staircase connection)", "accuracy_m": 1.0 }
+  ],
+  "staircase_connection_reference": {
+    "primary_side": "top_landing_west (y = 7.175)",
+    "erfan_side": "Erfan scan lowest landing",
+    "vertical_relation": "Erfan bottom landing floor = primary top landing floor (consistent to a few cm in every registration candidate)",
+    "horizontal_relation": "UNRESOLVED: yaw uncertain by about +/-7 deg and position by about +/-2 m; requires a shared landmark, a bridging scan or a floor plan",
+    "confidence": "low"
+  },
+  "points_of_interest": [],
+  "points_of_interest_note": "No statue or exhibit has been positively identified yet; POIs will be added once identified from photos or on site.",
+  "source_scans": [
+    {
+      "id": "youssef_primary",
+      "role": "reference frame",
+      "file": "Original/Youssef_Primary_Scan/obj/09_12_2026.obj",
+      "transform_to_gem": { "rotation_y_deg": 0.0, "translation": [0.0, 8.2039, 0.0], "scale": 1.0 },
+      "included_in_glb": true
+    },
+    {
+      "id": "additional1",
+      "role": "re-scan of part of the primary staircase (redundant coverage, not merged)",
+      "file": "Original/Additional_Scans/Additional1/obj/09_12_2026.obj",
+      "transform_to_gem": { "rotation_y_deg": -0.09, "translation": [-16.89, 9.444, -10.90], "scale": 1.0 },
+      "registration": { "method": "FFT plan-view search + point-to-plane ICP (4 DOF)", "within_10cm": 0.74, "within_25cm": 0.94, "rms_m": 0.053 },
+      "included_in_glb": false
+    },
+    {
+      "id": "erfan_upper_staircase",
+      "role": "upper staircase section",
+      "file": "Original/Erfan_Upper_Staircase/obj/09_12_2026.obj",
+      "transform_to_gem": null,
+      "partial_constraint": "translation_y = 5.53 + 8.2039 = 13.734 (vertical only)",
+      "included_in_glb": false
+    }
+  ],
+  "exports": {
+    "glb": "gem_hallway_optimized.glb",
+    "glb_draco": "gem_hallway_optimized_draco.glb",
+    "usdz": "gem_hallway_realitykit.usdz",
+    "blend": "gem_hallway_repaired.blend",
+    "consistency": "All three use the same frame; verified by re-import (see Documentation/validation.json)."
+  }
+}
