@@ -9,6 +9,18 @@ Both scenes use the same coordinate frame (`gem-great-hall-demo-v1`). Every pair
 - [comparison_statues.jpg](comparison_statues.jpg): 5 exhibit close-ups
 - `pairs/`: the individual full-size images (`*_before.jpg` / `*_after.jpg`)
 
+## Interactive comparison
+
+Open `Exports/demo/compare.html`, or use the "⇔ Compare with the previous version" link in the navigation demo. Both scenes load together with one shared camera, and you can fly anywhere. There are three modes:
+
+- **Slider:** drag the gold handle.
+- **Side by side.**
+- **Flip:** press Space to toggle.
+
+The dropdown has the same 12 viewpoints as the images. Screenshot: [compare_viewer.jpg](compare_viewer.jpg).
+
+On the upper landing (Erfan's scan) the statues sit up to about 2 m apart between the two versions. v2 corrected that scan's alignment (yaw 2.95°, 1.85 m along the climb) so its steps meet the lower flight on the same levels, so the same camera frames the objects slightly differently there.
+
 ## What changed
 
 | | Before (baseline) | After (polished v2) |

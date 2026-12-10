@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GEM Grand Staircase: before / after</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1b1a18">
+<style>
+  :root { --bg: #1b1a18; --panel: rgba(30, 28, 25, .9); --line: rgba(255, 255, 255, .12); --text: #eee6d6; --muted: #b8ad99; --gold: #e3b04b; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  .tag { position: fixed; top: 14px; padding: 6px 11px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); font-weight: 600; letter-spacing: .02em; pointer-events: none; }
+  .tag small { display: block; font-weight: 400; color: var(--muted); }
+  #tagL { left: 14px; } #tagR { right: 14px; text-align: right; }
+  #divider { position: fixed; top: 0; bottom: 0; width: 0; border-left: 2px solid var(--gold); pointer-events: none; }
+  #handle { position: fixed; top: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: var(--gold); color: #1b1a18;
+            display: grid; place-items: center; font-weight: 700; cursor: ew-resize; box-shadow: 0 2px 10px rgba(0,0,0,.5); user-select: none; touch-action: none; }
+  #bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center;
+         max-width: calc(100vw - 28px); padding: 8px 10px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); }
+  #bar select, #bar button { background: #2c2925; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; cursor: pointer; }
+  #bar button.on { background: var(--gold); color: #1b1a18; border-color: var(--gold); }
+  #bar a { color: var(--gold); text-decoration: none; margin-left: 6px; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); z-index: 5; }
+  #loading .b { width: 260px; height: 6px; border-radius: 3px; background: #333; overflow: hidden; margin-top: 10px; }
+  #loading .b > div { height: 100%; width: 0; background: var(--gold); transition: width .2s; }
+  body.side #handle { display: none; } body.flip #handle, body.flip #divider { display: none; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="tag" id="tagL">BEFORE<small>v0.1-baseline · raw combined scan</small></div>
+<div class="tag" id="tagR">AFTER<small>polished v2 · closed hall, scan-textured stairs</small></div>
+<div id="divider"></div><div id="handle">⇔</div>
+<div id="bar">
+  <select id="view" aria-label="Viewpoint"></select>
+  <button id="mSlider" class="on" title="Drag the gold handle">Slider</button>
+  <button id="mSide" title="Two views side by side, one camera">Side by side</button>
+  <button id="mFlip" title="Toggle the whole view (or press Space)">Flip</button>
+  <a href="index.html">Back to navigation demo</a>
+</div>
+<div id="loading"><div><div id="lt">Loading both scenes…</div><div class="b"><div id="pb"></div></div></div></div>
+<script type="module" src="compare.js"></script>
+</body>
+</html>
