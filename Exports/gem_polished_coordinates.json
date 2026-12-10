@@ -1,0 +1,2144 @@
+{
+ "environment_id": "gem-grand-staircase-polished-v2",
+ "coordinate_system": "gem-great-hall-demo-v1",
+ "asset": "gem_polished.glb",
+ "units": "meters",
+ "axes": {
+  "x": "horizontal (Polycam X axis, kept unchanged)",
+  "y": "up (gravity-aligned, from the iPhone IMU via Polycam)",
+  "z": "horizontal depth (Polycam Z axis, kept unchanged)",
+  "handedness": "right-handed, glTF / RealityKit convention",
+  "note": "The scan was not rotated. Horizontal axes are Polycam's arbitrary capture heading, not aligned to the building grid. X/Z are therefore not 'width/depth' of a single hallway: the scan contains two stair bands at different headings."
+ },
+ "origin": {
+  "definition": "Y = 0 is the finished ground-floor level at the foot of the Grand Staircase (area-weighted median of upward-facing ground-floor faces, p5-p95 spread 0.38 m). X = 0, Z = 0 is the horizontal centre of the Polycam export, which is NOT a physical landmark.",
+  "physical_reference": "ground floor level only",
+  "recommendation": "Once a surveyed landmark is chosen on site (e.g. a corner of a named statue plinth), add a horizontal offset here; do not edit the GLB."
+ },
+ "stair_frame": {
+  "climb_direction_gltf_xz": [
+   -0.99627,
+   -0.08629
+  ],
+  "note": "u = distance along the climb (step edges are perpendicular to it); measured from the step pattern (yaw -184.95 deg in the Blender plan)"
+ },
+ "stair_model_measured": [
+  {
+   "u_start": -2.43,
+   "u_end": 26.27,
+   "y_start": 0.0,
+   "y_end": 7.05,
+   "kind": "flight",
+   "risers": 46,
+   "rise_m": 0.1533,
+   "going_m": 0.624
+  },
+  {
+   "u_start": 26.27,
+   "u_end": 45.17,
+   "y_start": 7.05,
+   "y_end": 7.33,
+   "kind": "landing",
+   "risers": 0
+  },
+  {
+   "u_start": 45.17,
+   "u_end": 48.57,
+   "y_start": 7.33,
+   "y_end": 8.77,
+   "kind": "flight",
+   "risers": 10,
+   "rise_m": 0.144,
+   "going_m": 0.34
+  },
+  {
+   "u_start": 48.57,
+   "u_end": 51.27,
+   "y_start": 8.77,
+   "y_end": 8.77,
+   "kind": "landing",
+   "risers": 0
+  },
+  {
+   "u_start": 51.27,
+   "u_end": 55.32,
+   "y_start": 8.77,
+   "y_end": 10.37,
+   "kind": "flight",
+   "risers": 11,
+   "rise_m": 0.1455,
+   "going_m": 0.368
+  },
+  {
+   "u_start": 55.32,
+   "u_end": 57.77,
+   "y_start": 10.37,
+   "y_end": 10.37,
+   "kind": "landing",
+   "risers": 0
+  },
+  {
+   "u_start": 57.77,
+   "u_end": 60.12,
+   "y_start": 10.37,
+   "y_end": 11.74,
+   "kind": "flight",
+   "risers": 9,
+   "rise_m": 0.1522,
+   "going_m": 0.261
+  },
+  {
+   "u_start": 60.12,
+   "u_end": 64.32,
+   "y_start": 11.74,
+   "y_end": 11.74,
+   "kind": "landing",
+   "risers": 0
+  },
+  {
+   "u_start": 64.32,
+   "u_end": 66.3,
+   "y_start": 11.74,
+   "y_end": 13.245,
+   "kind": "flight",
+   "risers": 10,
+   "rise_m": 0.1505,
+   "going_m": 0.198
+  },
+  {
+   "u_start": 66.3,
+   "u_end": 81.2,
+   "y_start": 13.245,
+   "y_end": 13.3,
+   "kind": "landing",
+   "risers": 0
+  }
+ ],
+ "levels": [
+  {
+   "id": "ground_floor",
+   "y": 0.0
+  },
+  {
+   "id": "landing_shared (lower/upper scans)",
+   "y": 7.05,
+   "y_far_end": 7.33
+  },
+  {
+   "id": "landing_2",
+   "y": 8.77
+  },
+  {
+   "id": "landing_3",
+   "y": 10.37
+  },
+  {
+   "id": "landing_4",
+   "y": 11.74
+  },
+  {
+   "id": "upper_landing (scan end)",
+   "y": 13.25
+  }
+ ],
+ "layers": {
+  "scan_objects": {
+   "kind": "scan",
+   "default_visible": true,
+   "content": "statues, plinths, artefacts and everything standing on the floor"
+  },
+  "scan_floor_surface": {
+   "kind": "scan",
+   "default_visible": false,
+   "content": "the scanned floor/step surface, replaced visually by architecture_stairs"
+  },
+  "completion_statues": {
+   "kind": "estimated",
+   "default_visible": true,
+   "content": "closures of unscanned statue sides (screened Poisson), coloured from adjacent scanned stone; no carved detail invented"
+  },
+  "architecture_stairs": {
+   "kind": "measured",
+   "default_visible": true,
+   "content": "crisp steps/landings at measured heights, rise and going; drift-corrected to the scan"
+  },
+  "architecture_walls": {
+   "kind": "estimated",
+   "default_visible": true,
+   "content": "enclosure ~1 m outside the furthest scanned surface"
+  },
+  "architecture_clerestory": {
+   "kind": "estimated",
+   "default_visible": true,
+   "content": "glazing band along the +v wall per reference photos"
+  },
+  "architecture_ceiling": {
+   "kind": "estimated",
+   "default_visible": true,
+   "content": "faceted sloped ceiling 12-22 m above the floor line, per reference photos"
+  }
+ },
+ "source_scans": [
+  {
+   "id": "youssef_primary",
+   "transform_to_gem": {
+    "rotation_y_deg": 0.0,
+    "translation": [
+     0.0,
+     8.2039,
+     0.0
+    ],
+    "scale": 1.0
+   }
+  },
+  {
+   "id": "erfan_upper_staircase",
+   "transform_to_gem": {
+    "rotation_y_deg": 174.55,
+    "translation": [
+     -59.9849,
+     13.9708,
+     18.8648
+    ],
+    "scale": 1.0
+   },
+   "alignment": "v2: step edges made parallel to the lower flight (yaw +2.95 deg vs v1), along-climb +1.85 m and height -0.023 m from step-profile matching over the shared landing",
+   "uncertainty": {
+    "height_m": 0.05,
+    "along_climb_m": 0.5,
+    "across_m": 1.0,
+    "yaw_deg": 0.5
+   }
+  }
+ ],
+ "navigation": {
+  "description": "Ground hall -> lower flight -> shared landing -> upper flights -> upper landing; follows the scanned walking path, 0.7 m clearance from objects.",
+  "nodes": [
+   {
+    "id": "r000",
+    "position": [
+     42.347,
+     0.182,
+     20.986
+    ],
+    "u": -44.0
+   },
+   {
+    "id": "r001",
+    "position": [
+     40.358,
+     0.171,
+     20.777
+    ],
+    "u": -42.0
+   },
+   {
+    "id": "r002",
+    "position": [
+     38.376,
+     0.155,
+     20.481
+    ],
+    "u": -40.0
+   },
+   {
+    "id": "r003",
+    "position": [
+     36.415,
+     0.133,
+     19.938
+    ],
+    "u": -38.0
+   },
+   {
+    "id": "r004",
+    "position": [
+     34.5,
+     0.108,
+     18.875
+    ],
+    "u": -36.0
+   },
+   {
+    "id": "r005",
+    "position": [
+     32.65,
+     0.088,
+     17.059
+    ],
+    "u": -34.0
+   },
+   {
+    "id": "r006",
+    "position": [
+     30.867,
+     0.076,
+     14.467
+    ],
+    "u": -32.0
+   },
+   {
+    "id": "r007",
+    "position": [
+     29.138,
+     0.066,
+     11.248
+    ],
+    "u": -30.0
+   },
+   {
+    "id": "r008",
+    "position": [
+     27.449,
+     0.083,
+     7.569
+    ],
+    "u": -28.0
+   },
+   {
+    "id": "r009",
+    "position": [
+     25.789,
+     0.191,
+     3.561
+    ],
+    "u": -26.0
+   },
+   {
+    "id": "r010",
+    "position": [
+     24.145,
+     0.243,
+     -0.638
+    ],
+    "u": -24.0
+   },
+   {
+    "id": "r011",
+    "position": [
+     22.502,
+     0.128,
+     -4.84
+    ],
+    "u": -22.0
+   },
+   {
+    "id": "r012",
+    "position": [
+     20.835,
+     0.092,
+     -8.778
+    ],
+    "u": -20.0
+   },
+   {
+    "id": "r013",
+    "position": [
+     19.119,
+     0.086,
+     -12.139
+    ],
+    "u": -18.0
+   },
+   {
+    "id": "r014",
+    "position": [
+     17.331,
+     0.093,
+     -14.673
+    ],
+    "u": -16.0
+   },
+   {
+    "id": "r015",
+    "position": [
+     15.466,
+     0.103,
+     -16.317
+    ],
+    "u": -14.0
+   },
+   {
+    "id": "r016",
+    "position": [
+     13.538,
+     0.112,
+     -17.236
+    ],
+    "u": -12.0
+   },
+   {
+    "id": "r017",
+    "position": [
+     11.572,
+     0.12,
+     -17.719
+    ],
+    "u": -10.0
+   },
+   {
+    "id": "r018",
+    "position": [
+     9.578,
+     0.124,
+     -17.879
+    ],
+    "u": -8.0
+   },
+   {
+    "id": "r019",
+    "position": [
+     7.527,
+     0.113,
+     -17.369
+    ],
+    "u": -6.0
+   },
+   {
+    "id": "r020",
+    "position": [
+     5.372,
+     0.036,
+     -15.666
+    ],
+    "u": -4.0
+   },
+   {
+    "id": "r021",
+    "position": [
+     1.14,
+     0.625,
+     -13.16
+    ],
+    "u": 0.0
+   },
+   {
+    "id": "r022",
+    "position": [
+     -1.093,
+     1.095,
+     -10.554
+    ],
+    "u": 2.0
+   },
+   {
+    "id": "r023",
+    "position": [
+     -3.259,
+     1.826,
+     -8.726
+    ],
+    "u": 4.0
+   },
+   {
+    "id": "r024",
+    "position": [
+     -5.373,
+     2.414,
+     -7.498
+    ],
+    "u": 6.0
+   },
+   {
+    "id": "r025",
+    "position": [
+     -7.472,
+     2.988,
+     -6.446
+    ],
+    "u": 8.0
+   },
+   {
+    "id": "r026",
+    "position": [
+     -9.569,
+     3.452,
+     -5.406
+    ],
+    "u": 10.0
+   },
+   {
+    "id": "r027",
+    "position": [
+     -11.665,
+     4.018,
+     -4.39
+    ],
+    "u": 12.0
+   },
+   {
+    "id": "r028",
+    "position": [
+     -13.759,
+     4.408,
+     -3.391
+    ],
+    "u": 14.0
+   },
+   {
+    "id": "r029",
+    "position": [
+     -15.854,
+     4.796,
+     -2.375
+    ],
+    "u": 16.0
+   },
+   {
+    "id": "r030",
+    "position": [
+     -17.949,
+     5.187,
+     -1.367
+    ],
+    "u": 18.0
+   },
+   {
+    "id": "r031",
+    "position": [
+     -20.035,
+     5.574,
+     -0.462
+    ],
+    "u": 20.0
+   },
+   {
+    "id": "r032",
+    "position": [
+     -22.099,
+     6.137,
+     0.197
+    ],
+    "u": 22.0
+   },
+   {
+    "id": "r033",
+    "position": [
+     -24.139,
+     6.589,
+     0.564
+    ],
+    "u": 24.0
+   },
+   {
+    "id": "r034",
+    "position": [
+     -26.173,
+     7.07,
+     0.877
+    ],
+    "u": 26.0
+   },
+   {
+    "id": "r035",
+    "position": [
+     -28.236,
+     7.129,
+     1.517
+    ],
+    "u": 28.0
+   },
+   {
+    "id": "r036",
+    "position": [
+     -30.333,
+     7.191,
+     2.544
+    ],
+    "u": 30.0
+   },
+   {
+    "id": "r037",
+    "position": [
+     -32.43,
+     7.249,
+     3.579
+    ],
+    "u": 32.0
+   },
+   {
+    "id": "r038",
+    "position": [
+     -34.5,
+     7.302,
+     4.301
+    ],
+    "u": 34.0
+   },
+   {
+    "id": "r039",
+    "position": [
+     -36.555,
+     7.342,
+     4.852
+    ],
+    "u": 36.0
+   },
+   {
+    "id": "r040",
+    "position": [
+     -38.626,
+     7.367,
+     5.591
+    ],
+    "u": 38.0
+   },
+   {
+    "id": "r041",
+    "position": [
+     -40.722,
+     7.382,
+     6.608
+    ],
+    "u": 40.0
+   },
+   {
+    "id": "r042",
+    "position": [
+     -42.828,
+     7.394,
+     7.741
+    ],
+    "u": 42.0
+   },
+   {
+    "id": "r043",
+    "position": [
+     -44.942,
+     7.42,
+     8.976
+    ],
+    "u": 44.0
+   },
+   {
+    "id": "r044",
+    "position": [
+     -47.076,
+     7.884,
+     10.437
+    ],
+    "u": 46.0
+   },
+   {
+    "id": "r045",
+    "position": [
+     -49.226,
+     8.774,
+     12.086
+    ],
+    "u": 48.0
+   },
+   {
+    "id": "r046",
+    "position": [
+     -51.372,
+     8.946,
+     13.682
+    ],
+    "u": 50.0
+   },
+   {
+    "id": "r047",
+    "position": [
+     -53.488,
+     9.402,
+     14.939
+    ],
+    "u": 52.0
+   },
+   {
+    "id": "r048",
+    "position": [
+     -55.565,
+     10.134,
+     15.737
+    ],
+    "u": 54.0
+   },
+   {
+    "id": "r049",
+    "position": [
+     -57.614,
+     10.554,
+     16.215
+    ],
+    "u": 56.0
+   },
+   {
+    "id": "r050",
+    "position": [
+     -59.673,
+     10.687,
+     16.811
+    ],
+    "u": 58.0
+   },
+   {
+    "id": "r051",
+    "position": [
+     -61.801,
+     11.899,
+     18.204
+    ],
+    "u": 60.0
+   },
+   {
+    "id": "r052",
+    "position": [
+     -64.031,
+     11.888,
+     20.772
+    ],
+    "u": 62.0
+   },
+   {
+    "id": "r053",
+    "position": [
+     -66.307,
+     11.853,
+     23.873
+    ],
+    "u": 64.0
+   },
+   {
+    "id": "r054",
+    "position": [
+     -68.522,
+     13.16,
+     26.271
+    ],
+    "u": 66.0
+   },
+   {
+    "id": "r055",
+    "position": [
+     -70.636,
+     13.315,
+     27.496
+    ],
+    "u": 68.0
+   },
+   {
+    "id": "r056",
+    "position": [
+     -72.699,
+     13.345,
+     28.139
+    ],
+    "u": 70.0
+   },
+   {
+    "id": "r057",
+    "position": [
+     -74.77,
+     13.374,
+     28.874
+    ],
+    "u": 72.0
+   },
+   {
+    "id": "r058",
+    "position": [
+     -76.852,
+     13.382,
+     29.73
+    ],
+    "u": 74.0
+   },
+   {
+    "id": "r059",
+    "position": [
+     -78.912,
+     13.375,
+     30.342
+    ],
+    "u": 76.0
+   },
+   {
+    "id": "r060",
+    "position": [
+     -80.936,
+     13.369,
+     30.528
+    ],
+    "u": 78.0
+   }
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    18,
+    19
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    20,
+    21
+   ],
+   [
+    21,
+    22
+   ],
+   [
+    22,
+    23
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    28,
+    29
+   ],
+   [
+    29,
+    30
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    32,
+    33
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    36,
+    37
+   ],
+   [
+    37,
+    38
+   ],
+   [
+    38,
+    39
+   ],
+   [
+    39,
+    40
+   ],
+   [
+    40,
+    41
+   ],
+   [
+    41,
+    42
+   ],
+   [
+    42,
+    43
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    44,
+    45
+   ],
+   [
+    45,
+    46
+   ],
+   [
+    46,
+    47
+   ],
+   [
+    47,
+    48
+   ],
+   [
+    48,
+    49
+   ],
+   [
+    49,
+    50
+   ],
+   [
+    50,
+    51
+   ],
+   [
+    51,
+    52
+   ],
+   [
+    52,
+    53
+   ],
+   [
+    53,
+    54
+   ],
+   [
+    54,
+    55
+   ],
+   [
+    55,
+    56
+   ],
+   [
+    56,
+    57
+   ],
+   [
+    57,
+    58
+   ],
+   [
+    58,
+    59
+   ],
+   [
+    59,
+    60
+   ]
+  ]
+ },
+ "points_of_interest": [
+  {
+   "id": "exhibit_01",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    42.92,
+    0.171,
+    26.11
+   ],
+   "top_height": 7.76,
+   "object_height_m": 7.59,
+   "footprint_diag_m": 3.63,
+   "share_of_surface_completed": 0.45,
+   "u_along_climb_m": -45.0
+  },
+  {
+   "id": "exhibit_02",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    14.97,
+    0.194,
+    -32.85
+   ],
+   "top_height": 7.31,
+   "object_height_m": 7.12,
+   "footprint_diag_m": 3.61,
+   "share_of_surface_completed": 0.05,
+   "u_along_climb_m": -12.1
+  },
+  {
+   "id": "exhibit_03",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    2.84,
+    -0.019,
+    -3.24
+   ],
+   "top_height": 1.62,
+   "object_height_m": 1.64,
+   "footprint_diag_m": 2.2,
+   "share_of_surface_completed": 0.46,
+   "u_along_climb_m": -2.5
+  },
+  {
+   "id": "exhibit_04",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    2.83,
+    0.036,
+    -8.94
+   ],
+   "top_height": 1.54,
+   "object_height_m": 1.5,
+   "footprint_diag_m": 4.76,
+   "share_of_surface_completed": 0.78,
+   "u_along_climb_m": -2.0
+  },
+  {
+   "id": "exhibit_05",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -1.93,
+    1.256,
+    1.37
+   ],
+   "top_height": 3.05,
+   "object_height_m": 1.79,
+   "footprint_diag_m": 3.04,
+   "share_of_surface_completed": 0.45,
+   "u_along_climb_m": 1.8
+  },
+  {
+   "id": "exhibit_06",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -3.09,
+    1.632,
+    -3.01
+   ],
+   "top_height": 5.11,
+   "object_height_m": 3.48,
+   "footprint_diag_m": 3.43,
+   "share_of_surface_completed": 0.24,
+   "u_along_climb_m": 3.3
+  },
+  {
+   "id": "exhibit_07",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -2.99,
+    1.816,
+    -10.81
+   ],
+   "top_height": 3.39,
+   "object_height_m": 1.57,
+   "footprint_diag_m": 1.89,
+   "share_of_surface_completed": 0.33,
+   "u_along_climb_m": 3.9
+  },
+  {
+   "id": "exhibit_08",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -5.78,
+    2.2,
+    5.75
+   ],
+   "top_height": 4.46,
+   "object_height_m": 2.26,
+   "footprint_diag_m": 1.26,
+   "share_of_surface_completed": 0.28,
+   "u_along_climb_m": 5.3
+  },
+  {
+   "id": "exhibit_09",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -9.18,
+    3.593,
+    -22.54
+   ],
+   "top_height": 6.01,
+   "object_height_m": 2.42,
+   "footprint_diag_m": 2.41,
+   "share_of_surface_completed": 0.59,
+   "u_along_climb_m": 11.1
+  },
+  {
+   "id": "exhibit_10",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -11.96,
+    3.967,
+    -7.18
+   ],
+   "top_height": 5.18,
+   "object_height_m": 1.21,
+   "footprint_diag_m": 0.6,
+   "share_of_surface_completed": 0.56,
+   "u_along_climb_m": 12.5
+  },
+  {
+   "id": "exhibit_11",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -11.78,
+    4.049,
+    -13.51
+   ],
+   "top_height": 7.56,
+   "object_height_m": 3.51,
+   "footprint_diag_m": 6.47,
+   "share_of_surface_completed": 0.24,
+   "u_along_climb_m": 12.9
+  },
+  {
+   "id": "exhibit_12",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -12.88,
+    4.416,
+    -22.72
+   ],
+   "top_height": 10.0,
+   "object_height_m": 5.58,
+   "footprint_diag_m": 2.61,
+   "share_of_surface_completed": 0.15,
+   "u_along_climb_m": 14.8
+  },
+  {
+   "id": "exhibit_13",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -14.74,
+    4.719,
+    -13.77
+   ],
+   "top_height": 8.15,
+   "object_height_m": 3.43,
+   "footprint_diag_m": 3.99,
+   "share_of_surface_completed": 0.55,
+   "u_along_climb_m": 15.9
+  },
+  {
+   "id": "exhibit_14",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -17.48,
+    5.249,
+    -12.77
+   ],
+   "top_height": 8.37,
+   "object_height_m": 3.12,
+   "footprint_diag_m": 2.32,
+   "share_of_surface_completed": 0.58,
+   "u_along_climb_m": 18.5
+  },
+  {
+   "id": "exhibit_15",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -21.46,
+    5.769,
+    7.91
+   ],
+   "top_height": 9.43,
+   "object_height_m": 3.66,
+   "footprint_diag_m": 7.65,
+   "share_of_surface_completed": 0.18,
+   "u_along_climb_m": 20.7
+  },
+  {
+   "id": "exhibit_16",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -20.77,
+    5.991,
+    -7.82
+   ],
+   "top_height": 10.23,
+   "object_height_m": 4.24,
+   "footprint_diag_m": 6.62,
+   "share_of_surface_completed": 0.57,
+   "u_along_climb_m": 21.4
+  },
+  {
+   "id": "exhibit_17",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -20.3,
+    5.854,
+    -17.24
+   ],
+   "top_height": 8.48,
+   "object_height_m": 2.63,
+   "footprint_diag_m": 1.92,
+   "share_of_surface_completed": 0.55,
+   "u_along_climb_m": 21.7
+  },
+  {
+   "id": "exhibit_18",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -24.21,
+    6.692,
+    -7.44
+   ],
+   "top_height": 8.95,
+   "object_height_m": 2.26,
+   "footprint_diag_m": 5.15,
+   "share_of_surface_completed": 0.6,
+   "u_along_climb_m": 24.8
+  },
+  {
+   "id": "exhibit_19",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -24.85,
+    6.816,
+    -17.37
+   ],
+   "top_height": 13.29,
+   "object_height_m": 6.47,
+   "footprint_diag_m": 4.03,
+   "share_of_surface_completed": 0.73,
+   "u_along_climb_m": 26.3
+  },
+  {
+   "id": "exhibit_20",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -26.22,
+    7.021,
+    -3.65
+   ],
+   "top_height": 10.27,
+   "object_height_m": 3.25,
+   "footprint_diag_m": 3.42,
+   "share_of_surface_completed": 0.55,
+   "u_along_climb_m": 26.4
+  },
+  {
+   "id": "exhibit_21",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -29.08,
+    7.086,
+    27.55
+   ],
+   "top_height": 9.81,
+   "object_height_m": 2.72,
+   "footprint_diag_m": 9.0,
+   "share_of_surface_completed": 0.65,
+   "u_along_climb_m": 26.6
+  },
+  {
+   "id": "exhibit_22",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -31.11,
+    7.248,
+    19.77
+   ],
+   "top_height": 11.75,
+   "object_height_m": 4.5,
+   "footprint_diag_m": 2.29,
+   "share_of_surface_completed": 0.08,
+   "u_along_climb_m": 29.3
+  },
+  {
+   "id": "exhibit_23",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -29.1,
+    7.112,
+    -6.06
+   ],
+   "top_height": 9.56,
+   "object_height_m": 2.45,
+   "footprint_diag_m": 1.7,
+   "share_of_surface_completed": 0.23,
+   "u_along_climb_m": 29.5
+  },
+  {
+   "id": "exhibit_24",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -30.57,
+    7.159,
+    -6.7
+   ],
+   "top_height": 8.62,
+   "object_height_m": 1.46,
+   "footprint_diag_m": 2.29,
+   "share_of_surface_completed": 0.73,
+   "u_along_climb_m": 31.0
+  },
+  {
+   "id": "exhibit_25",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -31.87,
+    7.238,
+    -1.13
+   ],
+   "top_height": 14.41,
+   "object_height_m": 7.17,
+   "footprint_diag_m": 7.73,
+   "share_of_surface_completed": 0.61,
+   "u_along_climb_m": 31.8
+  },
+  {
+   "id": "exhibit_26",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -38.71,
+    7.372,
+    16.97
+   ],
+   "top_height": 14.96,
+   "object_height_m": 7.59,
+   "footprint_diag_m": 7.28,
+   "share_of_surface_completed": 0.59,
+   "u_along_climb_m": 37.1
+  },
+  {
+   "id": "exhibit_27",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -37.12,
+    7.387,
+    -3.46
+   ],
+   "top_height": 9.07,
+   "object_height_m": 1.68,
+   "footprint_diag_m": 2.65,
+   "share_of_surface_completed": 0.53,
+   "u_along_climb_m": 37.3
+  },
+  {
+   "id": "exhibit_28",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -38.21,
+    7.304,
+    6.32
+   ],
+   "top_height": 8.34,
+   "object_height_m": 1.04,
+   "footprint_diag_m": 2.9,
+   "share_of_surface_completed": 0.66,
+   "u_along_climb_m": 37.5
+  },
+  {
+   "id": "exhibit_29",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -37.65,
+    7.411,
+    -0.89
+   ],
+   "top_height": 11.09,
+   "object_height_m": 3.68,
+   "footprint_diag_m": 3.1,
+   "share_of_surface_completed": 0.14,
+   "u_along_climb_m": 37.6
+  },
+  {
+   "id": "exhibit_30",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -37.92,
+    7.376,
+    1.79
+   ],
+   "top_height": 8.99,
+   "object_height_m": 1.61,
+   "footprint_diag_m": 2.7,
+   "share_of_surface_completed": 0.61,
+   "u_along_climb_m": 37.6
+  },
+  {
+   "id": "exhibit_31",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -41.02,
+    7.347,
+    5.72
+   ],
+   "top_height": 8.42,
+   "object_height_m": 1.07,
+   "footprint_diag_m": 4.13,
+   "share_of_surface_completed": 0.8,
+   "u_along_climb_m": 40.4
+  },
+  {
+   "id": "exhibit_32",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -41.19,
+    7.419,
+    2.77
+   ],
+   "top_height": 8.48,
+   "object_height_m": 1.06,
+   "footprint_diag_m": 6.49,
+   "share_of_surface_completed": 0.54,
+   "u_along_climb_m": 40.8
+  },
+  {
+   "id": "exhibit_33",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -42.34,
+    7.387,
+    15.05
+   ],
+   "top_height": 8.55,
+   "object_height_m": 1.16,
+   "footprint_diag_m": 1.24,
+   "share_of_surface_completed": 0.76,
+   "u_along_climb_m": 40.9
+  },
+  {
+   "id": "exhibit_34",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -41.18,
+    7.51,
+    -3.15
+   ],
+   "top_height": 9.15,
+   "object_height_m": 1.64,
+   "footprint_diag_m": 6.94,
+   "share_of_surface_completed": 0.68,
+   "u_along_climb_m": 41.3
+  },
+  {
+   "id": "exhibit_35",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -44.76,
+    7.407,
+    20.46
+   ],
+   "top_height": 9.03,
+   "object_height_m": 1.62,
+   "footprint_diag_m": 2.53,
+   "share_of_surface_completed": 0.54,
+   "u_along_climb_m": 42.8
+  },
+  {
+   "id": "exhibit_36",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -43.23,
+    7.473,
+    2.09
+   ],
+   "top_height": 9.11,
+   "object_height_m": 1.64,
+   "footprint_diag_m": 4.11,
+   "share_of_surface_completed": 0.31,
+   "u_along_climb_m": 42.9
+  },
+  {
+   "id": "exhibit_37",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -44.38,
+    7.411,
+    15.18
+   ],
+   "top_height": 9.08,
+   "object_height_m": 1.67,
+   "footprint_diag_m": 2.55,
+   "share_of_surface_completed": 0.21,
+   "u_along_climb_m": 42.9
+  },
+  {
+   "id": "exhibit_38",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -44.69,
+    7.424,
+    17.82
+   ],
+   "top_height": 11.22,
+   "object_height_m": 3.8,
+   "footprint_diag_m": 3.14,
+   "share_of_surface_completed": 0.61,
+   "u_along_climb_m": 43.0
+  },
+  {
+   "id": "exhibit_39",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -45.49,
+    7.379,
+    25.69
+   ],
+   "top_height": 10.94,
+   "object_height_m": 3.56,
+   "footprint_diag_m": 3.27,
+   "share_of_surface_completed": 0.6,
+   "u_along_climb_m": 43.1
+  },
+  {
+   "id": "exhibit_40",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -44.3,
+    7.529,
+    0.63
+   ],
+   "top_height": 13.47,
+   "object_height_m": 5.94,
+   "footprint_diag_m": 0.79,
+   "share_of_surface_completed": 0.04,
+   "u_along_climb_m": 44.1
+  },
+  {
+   "id": "exhibit_41",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -44.55,
+    7.483,
+    2.19
+   ],
+   "top_height": 13.24,
+   "object_height_m": 5.76,
+   "footprint_diag_m": 0.57,
+   "share_of_surface_completed": 0.04,
+   "u_along_climb_m": 44.2
+  },
+  {
+   "id": "exhibit_42",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -49.4,
+    8.39,
+    27.05
+   ],
+   "top_height": 14.15,
+   "object_height_m": 5.76,
+   "footprint_diag_m": 5.99,
+   "share_of_surface_completed": 0.19,
+   "u_along_climb_m": 46.9
+  },
+  {
+   "id": "exhibit_43",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -48.0,
+    8.271,
+    8.86
+   ],
+   "top_height": 9.55,
+   "object_height_m": 1.28,
+   "footprint_diag_m": 5.1,
+   "share_of_surface_completed": 0.5,
+   "u_along_climb_m": 47.1
+  },
+  {
+   "id": "exhibit_44",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -49.0,
+    8.341,
+    19.54
+   ],
+   "top_height": 9.44,
+   "object_height_m": 1.1,
+   "footprint_diag_m": 5.53,
+   "share_of_surface_completed": 0.44,
+   "u_along_climb_m": 47.1
+  },
+  {
+   "id": "exhibit_45",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -51.45,
+    8.965,
+    20.56
+   ],
+   "top_height": 13.89,
+   "object_height_m": 4.92,
+   "footprint_diag_m": 3.03,
+   "share_of_surface_completed": 0.2,
+   "u_along_climb_m": 49.5
+  },
+  {
+   "id": "exhibit_46",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -50.81,
+    8.888,
+    12.8
+   ],
+   "top_height": 10.95,
+   "object_height_m": 2.06,
+   "footprint_diag_m": 2.93,
+   "share_of_surface_completed": 0.56,
+   "u_along_climb_m": 49.5
+  },
+  {
+   "id": "exhibit_47",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -53.14,
+    9.351,
+    11.21
+   ],
+   "top_height": 10.97,
+   "object_height_m": 1.62,
+   "footprint_diag_m": 5.84,
+   "share_of_surface_completed": 0.62,
+   "u_along_climb_m": 52.0
+  },
+  {
+   "id": "exhibit_48",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -53.77,
+    9.647,
+    11.26
+   ],
+   "top_height": 14.79,
+   "object_height_m": 5.14,
+   "footprint_diag_m": 2.31,
+   "share_of_surface_completed": 0.03,
+   "u_along_climb_m": 52.6
+  },
+  {
+   "id": "exhibit_49",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -57.89,
+    10.616,
+    22.86
+   ],
+   "top_height": 16.78,
+   "object_height_m": 6.16,
+   "footprint_diag_m": 9.77,
+   "share_of_surface_completed": 0.61,
+   "u_along_climb_m": 55.7
+  },
+  {
+   "id": "exhibit_50",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -64.16,
+    11.841,
+    22.65
+   ],
+   "top_height": 16.4,
+   "object_height_m": 4.56,
+   "footprint_diag_m": 2.09,
+   "share_of_surface_completed": 0.67,
+   "u_along_climb_m": 62.0
+  },
+  {
+   "id": "exhibit_51",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -65.34,
+    11.827,
+    18.53
+   ],
+   "top_height": 19.11,
+   "object_height_m": 7.28,
+   "footprint_diag_m": 8.59,
+   "share_of_surface_completed": 0.46,
+   "u_along_climb_m": 63.5
+  },
+  {
+   "id": "exhibit_52",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -66.67,
+    11.946,
+    22.29
+   ],
+   "top_height": 13.27,
+   "object_height_m": 1.32,
+   "footprint_diag_m": 5.29,
+   "share_of_surface_completed": 0.59,
+   "u_along_climb_m": 64.5
+  },
+  {
+   "id": "exhibit_53",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -70.59,
+    13.216,
+    34.87
+   ],
+   "top_height": 18.8,
+   "object_height_m": 5.58,
+   "footprint_diag_m": 3.77,
+   "share_of_surface_completed": 0.33,
+   "u_along_climb_m": 67.3
+  },
+  {
+   "id": "exhibit_54",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -70.15,
+    13.236,
+    22.21
+   ],
+   "top_height": 17.85,
+   "object_height_m": 4.61,
+   "footprint_diag_m": 1.83,
+   "share_of_surface_completed": 0.06,
+   "u_along_climb_m": 68.0
+  },
+  {
+   "id": "exhibit_55",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -70.95,
+    13.238,
+    21.0
+   ],
+   "top_height": 20.83,
+   "object_height_m": 7.59,
+   "footprint_diag_m": 7.65,
+   "share_of_surface_completed": 0.35,
+   "u_along_climb_m": 68.9
+  },
+  {
+   "id": "exhibit_56",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -71.39,
+    13.232,
+    23.67
+   ],
+   "top_height": 15.7,
+   "object_height_m": 2.47,
+   "footprint_diag_m": 5.6,
+   "share_of_surface_completed": 0.34,
+   "u_along_climb_m": 69.1
+  },
+  {
+   "id": "exhibit_57",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -72.26,
+    13.298,
+    30.0
+   ],
+   "top_height": 15.36,
+   "object_height_m": 2.06,
+   "footprint_diag_m": 4.8,
+   "share_of_surface_completed": 0.63,
+   "u_along_climb_m": 69.4
+  },
+  {
+   "id": "exhibit_58",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -71.72,
+    13.248,
+    19.71
+   ],
+   "top_height": 14.93,
+   "object_height_m": 1.68,
+   "footprint_diag_m": 1.24,
+   "share_of_surface_completed": 0.36,
+   "u_along_climb_m": 69.8
+  },
+  {
+   "id": "exhibit_59",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -71.01,
+    13.317,
+    10.87
+   ],
+   "top_height": 20.58,
+   "object_height_m": 7.26,
+   "footprint_diag_m": 7.85,
+   "share_of_surface_completed": 0.21,
+   "u_along_climb_m": 69.8
+  },
+  {
+   "id": "exhibit_60",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -72.22,
+    13.278,
+    16.89
+   ],
+   "top_height": 16.2,
+   "object_height_m": 2.92,
+   "footprint_diag_m": 1.06,
+   "share_of_surface_completed": 0.52,
+   "u_along_climb_m": 70.5
+  },
+  {
+   "id": "exhibit_61",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -75.09,
+    13.299,
+    36.64
+   ],
+   "top_height": 17.91,
+   "object_height_m": 4.61,
+   "footprint_diag_m": 4.86,
+   "share_of_surface_completed": 0.68,
+   "u_along_climb_m": 71.6
+  },
+  {
+   "id": "exhibit_62",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -75.58,
+    13.255,
+    20.76
+   ],
+   "top_height": 14.27,
+   "object_height_m": 1.02,
+   "footprint_diag_m": 1.85,
+   "share_of_surface_completed": 0.29,
+   "u_along_climb_m": 73.5
+  },
+  {
+   "id": "exhibit_63",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -74.74,
+    13.321,
+    11.0
+   ],
+   "top_height": 14.79,
+   "object_height_m": 1.47,
+   "footprint_diag_m": 1.29,
+   "share_of_surface_completed": 0.68,
+   "u_along_climb_m": 73.5
+  },
+  {
+   "id": "exhibit_64",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -76.07,
+    13.267,
+    23.33
+   ],
+   "top_height": 14.84,
+   "object_height_m": 1.57,
+   "footprint_diag_m": 0.71,
+   "share_of_surface_completed": 0.32,
+   "u_along_climb_m": 73.8
+  },
+  {
+   "id": "exhibit_65",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -76.88,
+    13.317,
+    26.73
+   ],
+   "top_height": 16.18,
+   "object_height_m": 2.86,
+   "footprint_diag_m": 3.33,
+   "share_of_surface_completed": 0.07,
+   "u_along_climb_m": 74.3
+  },
+  {
+   "id": "exhibit_66",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -78.12,
+    13.306,
+    37.01
+   ],
+   "top_height": 18.1,
+   "object_height_m": 4.79,
+   "footprint_diag_m": 2.77,
+   "share_of_surface_completed": 0.35,
+   "u_along_climb_m": 74.6
+  },
+  {
+   "id": "exhibit_67",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -77.7,
+    13.331,
+    29.54
+   ],
+   "top_height": 15.7,
+   "object_height_m": 2.37,
+   "footprint_diag_m": 1.84,
+   "share_of_surface_completed": 0.2,
+   "u_along_climb_m": 74.9
+  },
+  {
+   "id": "exhibit_68",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -77.11,
+    13.304,
+    16.39
+   ],
+   "top_height": 16.1,
+   "object_height_m": 2.8,
+   "footprint_diag_m": 3.81,
+   "share_of_surface_completed": 0.44,
+   "u_along_climb_m": 75.4
+  },
+  {
+   "id": "exhibit_69",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -77.02,
+    13.322,
+    13.7
+   ],
+   "top_height": 16.65,
+   "object_height_m": 3.33,
+   "footprint_diag_m": 2.14,
+   "share_of_surface_completed": 0.46,
+   "u_along_climb_m": 75.6
+  },
+  {
+   "id": "exhibit_70",
+   "name": null,
+   "identified": false,
+   "kind": "free-standing object (statue / stela / column / plinth group candidate)",
+   "position": [
+    -84.04,
+    13.317,
+    32.11
+   ],
+   "top_height": 14.66,
+   "object_height_m": 1.34,
+   "footprint_diag_m": 5.12,
+   "share_of_surface_completed": 0.54,
+   "u_along_climb_m": 81.0
+  }
+ ],
+ "points_of_interest_note": "Detected automatically as free-standing objects >= 1 m tall; not identified by name; some may be visitors captured during scanning.",
+ "triangle_counts": {
+  "scan_objects": 138309,
+  "scan_floor_surface": 147109,
+  "completion": 37263,
+  "completion_mirrored": 13986,
+  "scan_outside_room": 17789,
+  "stairs": 41310,
+  "walls": 510,
+  "clerestory": 130,
+  "ceiling": 19954
+ }
+}

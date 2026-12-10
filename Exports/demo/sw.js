@@ -1,5 +1,5 @@
 // Offline support: app shell precached; model, metadata and three.js modules cached on first use.
-const CACHE = 'gem-nav-v1';
+const CACHE = 'gem-nav-v3';
 const SHELL = ['./', './index.html', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(

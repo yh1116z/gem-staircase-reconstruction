@@ -7,3 +7,9 @@ __pycache__/
 *.log
 *.bak
 **/superseded/
+
+# Large regenerable intermediates of the polish pipeline (rebuild with Working/scripts 20-34)
+Working/Polish/*.npy
+Working/Polish/stage31_classified.blend
+Working/Polish/texsrc/floor_*.png
+Working/Polish/texsrc/patch_*.png

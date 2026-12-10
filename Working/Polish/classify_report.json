@@ -1,0 +1,102 @@
+{
+ "chunks": {
+  "gem_primary_chunk_00_objects": {
+   "object_tris": 5183,
+   "floor_tris": 6138
+  },
+  "gem_primary_chunk_01_objects": {
+   "object_tris": 4570,
+   "floor_tris": 4462
+  },
+  "gem_primary_chunk_02_objects": {
+   "object_tris": 1072,
+   "floor_tris": 4929
+  },
+  "gem_primary_chunk_03_objects": {
+   "object_tris": 5334,
+   "floor_tris": 5101
+  },
+  "gem_primary_chunk_04_objects": {
+   "object_tris": 9712,
+   "floor_tris": 6148
+  },
+  "gem_primary_chunk_05_objects": {
+   "object_tris": 9278,
+   "floor_tris": 7851
+  },
+  "gem_primary_chunk_06_objects": {
+   "object_tris": 6249,
+   "floor_tris": 5533
+  },
+  "gem_primary_chunk_07_objects": {
+   "object_tris": 7686,
+   "floor_tris": 10025
+  },
+  "gem_primary_chunk_08_objects": {
+   "object_tris": 12680,
+   "floor_tris": 2718
+  },
+  "gem_primary_chunk_09_objects": {
+   "object_tris": 5165,
+   "floor_tris": 3575
+  },
+  "gem_primary_chunk_10_objects": {
+   "object_tris": 2422,
+   "floor_tris": 3875
+  },
+  "gem_primary_chunk_11_objects": {
+   "object_tris": 1447,
+   "floor_tris": 4707
+  },
+  "gem_primary_chunk_12_objects": {
+   "object_tris": 13363,
+   "floor_tris": 4544
+  },
+  "gem_primary_chunk_13_objects": {
+   "object_tris": 10226,
+   "floor_tris": 9917
+  },
+  "gem_primary_chunk_14_objects": {
+   "object_tris": 8892,
+   "floor_tris": 3051
+  },
+  "gem_primary_chunk_15_objects": {
+   "object_tris": 7301,
+   "floor_tris": 1666
+  },
+  "gem_erfan_chunk_00_objects": {
+   "object_tris": 4824,
+   "floor_tris": 4164
+  },
+  "gem_erfan_chunk_01_objects": {
+   "object_tris": 6175,
+   "floor_tris": 4049
+  },
+  "gem_erfan_chunk_02_objects": {
+   "object_tris": 7774,
+   "floor_tris": 10614
+  },
+  "gem_erfan_chunk_03_objects": {
+   "object_tris": 5532,
+   "floor_tris": 8539
+  },
+  "gem_erfan_chunk_04_objects": {
+   "object_tris": 9784,
+   "floor_tris": 8983
+  },
+  "gem_erfan_chunk_05_objects": {
+   "object_tris": 6106,
+   "floor_tris": 4793
+  },
+  "gem_erfan_chunk_06_objects": {
+   "object_tris": 5393,
+   "floor_tris": 11181
+  },
+  "gem_erfan_chunk_07_objects": {
+   "object_tris": 5025,
+   "floor_tris": 5451
+  }
+ },
+ "object_tris": 161193,
+ "floor_tris": 142014
+}

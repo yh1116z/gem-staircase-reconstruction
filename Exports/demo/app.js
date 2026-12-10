@@ -6,8 +6,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 
-const MODEL = new URLSearchParams(location.search).get('model') || '../gem_environment_draco.glb';
-const META = '../gem_environment_coordinates.json';
+const MODEL = new URLSearchParams(location.search).get('model') || '../gem_polished_draco.glb';
+const META = '../gem_polished_coordinates.json';
 const EST_TINT = new THREE.Color(0xff8a3d);
 const ROUTE_COLOR = 0x31c4f3, EXHIBIT_COLOR = 0xe3b04b;
 
@@ -24,8 +24,10 @@ scene.background = new THREE.Color(0x1b1a18);
 const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 800);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true; controls.dampingFactor = 0.08; controls.maxPolarAngle = Math.PI * 0.495;
-scene.add(new THREE.HemisphereLight(0xfff4e0, 0x3a3026, 1.6));
-const sun = new THREE.DirectionalLight(0xffffff, 1.2); sun.position.set(30, 60, 20); scene.add(sun);
+// Lighting only affects the architecture layer (scan + completion are unlit with their photo colours).
+scene.add(new THREE.HemisphereLight(0xfff6e8, 0xcfc0a4, 1.6));
+const sun = new THREE.DirectionalLight(0xfff1dc, 1.1); sun.position.set(25, 60, 40); scene.add(sun);          // daylight through the clerestory (+z side)
+const bounce = new THREE.DirectionalLight(0xffe9cc, 0.9); bounce.position.set(-20, -40, -30); scene.add(bounce); // floor bounce: makes the ceiling facets read
 addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
 
 // ---------- load metadata + model
@@ -43,13 +45,15 @@ $('loading').remove();
 
 // layers
 const layers = {};
-for (const name of ['scan_youssef_primary', 'scan_erfan_upper', 'infill_estimated_floor', 'infill_estimated_walls', 'infill_estimated_ceiling'])
-  layers[name] = env.getObjectByName(name);
+const LAYER_NAMES = ['scan_objects', 'scan_floor_surface', 'completion', 'architecture_stairs', 'architecture_walls', 'architecture_clerestory', 'architecture_ceiling'];
+for (const name of LAYER_NAMES) layers[name] = env.getObjectByName(name);
 const estMats = [];
-for (const k of ['infill_estimated_floor', 'infill_estimated_walls', 'infill_estimated_ceiling']) {
-  layers[k]?.traverse(o => { if (o.isMesh) { o.material.side = THREE.DoubleSide; o.material.userData.base = o.material.color.clone(); estMats.push(o.material); } });
+// estimated layers (tintable). Walls/ceiling stay single-sided so the overview sees inside like a cut-away model.
+for (const k of ['completion', 'architecture_walls', 'architecture_clerestory', 'architecture_ceiling']) {
+  layers[k]?.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); /* mirrored parts share the scan's texture material: clone so tint never touches the real scan */ o.material.userData.base = o.material.color.clone(); estMats.push(o.material); } });
 }
-if (layers.infill_estimated_ceiling) layers.infill_estimated_ceiling.visible = false;
+{ const o = env.getObjectByName('scan_outside_room'); if (o) o.visible = false; }
+if (layers.scan_floor_surface) layers.scan_floor_surface.visible = false;
 document.querySelectorAll('input[data-layer]').forEach(cb => cb.addEventListener('change', () => {
   const l = layers[cb.dataset.layer]; if (l) l.visible = cb.checked;
 }));
@@ -105,7 +109,7 @@ const exhibits = meta.points_of_interest.map((e, i) => {
   // nearest route node (prefer horizontal distance)
   let best = 0, bd = Infinity;
   nodes.forEach((n, k) => { const d = Math.hypot(n.x - base.x, n.z - base.z) + 2 * Math.abs(n.y - base.y); if (d < bd) { bd = d; best = k; } });
-  return { ...e, base, head, routeIndex: best, label: `${e.id.replace('exhibit_', 'Exhibit ')} · ${e.source_scan === 'erfan_upper' ? 'upper flight' : 'lower flight'} · ${e.object_height_m} m tall` };
+  return { ...e, base, head, routeIndex: best, label: `${e.id.replace('exhibit_', 'Exhibit ')} · ${e.position[1] < 0.6 ? 'ground hall' : e.position[1] < 7.6 ? 'lower flight' : 'upper flights'} · ${e.object_height_m} m tall` };
 });
 demo.exhibits = exhibits.length;
 $('showEx').addEventListener('change', (e) => exGroup.visible = e.target.checked);
@@ -149,8 +153,8 @@ function select(e) {
   if (!e) { $('info').style.display = 'none'; return; }
   e.head.material = exSel;
   $('iTitle').textContent = e.id.replace('exhibit_', 'Exhibit ');
-  $('iBody').innerHTML = `${e.kind}<br>Height ≈ ${e.object_height_m} m · footprint ${e.footprint_m2} m²<br>` +
-    `Position (x, y, z): ${e.position.map(v => v.toFixed(2)).join(', ')} m<br>Scan: ${e.source_scan}`;
+  $('iBody').innerHTML = `${e.kind}<br>Height ≈ ${e.object_height_m} m · ${Math.round(e.share_of_surface_completed * 100)} % of its surface completed (unscanned sides)<br>` +
+    `Position (x, y, z): ${e.position.map(v => v.toFixed(2)).join(', ')} m`;
   $('info').style.display = 'block';
   $('iGo').onclick = () => { dest.value = 'ex:' + exhibits.indexOf(e); $('go').disabled = false; routeTo(dest.value); };
 }
@@ -166,7 +170,7 @@ renderer.domElement.addEventListener('pointerup', (ev) => {
 });
 
 // ---------- camera helpers, overview, tour
-const box = new THREE.Box3().setFromObject(layers.scan_youssef_primary).union(new THREE.Box3().setFromObject(layers.scan_erfan_upper));
+const box = new THREE.Box3().setFromObject(layers.scan_objects);
 const center = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3());
 demo.bboxMin = box.min.toArray().map(v => +v.toFixed(2)); demo.bboxMax = box.max.toArray().map(v => +v.toFixed(2));
 let fly = null;
@@ -179,7 +183,6 @@ let tour = null;
 const full = new THREE.CatmullRomCurve3(nodes.map(p => p.clone()), false, 'centripetal'); const fullLen = full.getLength();
 function startTour() {
   showRoute(nodes); tour = { s: performance.now() }; controls.enabled = false; $('tour').textContent = '■ Stop';
-  layers.infill_estimated_ceiling && (layers.infill_estimated_ceiling.visible = document.querySelector('[data-layer=infill_estimated_ceiling]').checked);
 }
 function stopTour() { if (!tour) return; tour = null; controls.enabled = true; $('tour').textContent = '▶ Walk the staircase'; }
 $('tour').addEventListener('click', () => tour ? stopTour() : startTour());

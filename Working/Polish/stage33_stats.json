@@ -1,0 +1,13 @@
+{
+ "tris": {
+  "scan_objects": 138309,
+  "scan_floor_surface": 147109,
+  "completion": 37263,
+  "completion_mirrored": 13986,
+  "scan_outside_room": 17789,
+  "stairs": 41310,
+  "walls": 510,
+  "clerestory": 130,
+  "ceiling": 19954
+ }
+}

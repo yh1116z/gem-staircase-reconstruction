@@ -1,0 +1,14 @@
+[
+ {
+  "component": 183,
+  "length_m": 8.8,
+  "height_m": 1.7,
+  "thickness_sd_m": 0.08
+ },
+ {
+  "component": 256,
+  "length_m": 14.4,
+  "height_m": 1.6,
+  "thickness_sd_m": 0.242
+ }
+]
